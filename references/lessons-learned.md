@@ -1,5 +1,14 @@
 # 实战记录与代码片段
 
+## 0. 通用外壳与课程 JSON（复用到其他课程）
+
+- `assets/shell.html` 是抽出来的 UI 外壳：CSS + 交互 JS 引擎，所有课程共用。
+- 占位符统一用 `@@COURSE_TITLE@@`、`@@COURSE_BADGE@@`、`@@COURSE_SUBTITLE@@`、`@@COURSE_NOTE@@`、`@@STORAGE_KEY@@`、`@@COURSE_JSON@@`、`@@THEME@@`；不要用 `{{...}}` 形式，系统的密钥占位符机制会把它替换成随机串。
+- `scripts/build.mjs` 读课程 JSON、校验结构、注入 `JSON.stringify(lessons)`（`<` 转成 `<` 避免闭合 `</script>`）、按 `meta.id` 生成独立 `localStorage` key（`interactive-course-<id>-v1`）。
+- 顶栏进度总数原来写死 `/12`，现在模板里是 `<span id="progTotal">0</span>`，`updateProgress` 里同步为 `COURSE.length`，其他课程（如 4 课迷你示例）才会显示 `/4`。
+- 换课程：复制 `examples/mini-demo/course.json` → 改 `meta` 和 `lessons` → `node scripts/build.mjs new.json new.html` → `file://` 验证。
+- 参考成品已拆成 `examples/software-engineering/course.json`（12 课 / 63 卡片 / 36 题），`index.html` 由构建脚本生成。
+
 来自《软件工程导论》交互式复习课程（`software-engineering-course.html`）的构建过程，供实现时对照。
 
 ## 1. 为什么会出现“页面没动画”

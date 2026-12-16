@@ -1,0 +1,142 @@
+{
+  "id": "mini-computer-network",
+  "title": "计算机网络速记",
+  "badge": "CN",
+  "subtitle": "示例 · 换一门课只需换这份 JSON",
+  "note": "迷你演示 · 共 4 课",
+  "theme": {
+    "primary": "#0f766e",
+    "primarySoft": "#e6f7f4",
+    "primary2": "#14b8a6"
+  },
+  "lessons": [
+    {
+      "id": "osi",
+      "chapter": "第1章 · 体系结构",
+      "title": "OSI 七层模型",
+      "sub": "从物理层到应用层，七层名字按顺序记住。",
+      "goals": ["七层顺序", "每层一句话职责"],
+      "cards": [
+        {
+          "title": "七层顺序（背口诀）",
+          "html": "<p>自底向上：<span class=\"hl\">物理层 → 数据链路层 → 网络层 → 传输层 → 会话层 → 表示层 → 应用层</span>。</p><div class=\"flow\"><span class=\"step def\">物理层</span><span class=\"arrow\">→</span><span class=\"step def\">数据链路层</span><span class=\"arrow\">→</span><span class=\"step def\">网络层</span><span class=\"arrow\">→</span><span class=\"step def\">传输层</span><span class=\"arrow\">→</span><span class=\"step def\">会话层</span><span class=\"arrow\">→</span><span class=\"step def\">表示层</span><span class=\"arrow\">→</span><span class=\"step def\">应用层</span></div>"
+        },
+        {
+          "title": "每层一句话职责",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>层</th><th>职责</th><th>典型协议 / 设备</th></tr></thead><tbody><tr><td>物理层</td><td>在传输媒体上传输原始比特</td><td>网线、集线器</td></tr><tr><td>数据链路层</td><td>成帧、差错检测、MAC 寻址</td><td>以太网、交换机</td></tr><tr><td>网络层</td><td>分组路由与转发</td><td>IP、路由器</td></tr><tr><td>传输层</td><td>端到端的可靠或不可靠传输</td><td>TCP、UDP</td></tr><tr><td>应用层</td><td>直接为应用进程提供服务</td><td>HTTP、DNS、SMTP</td></tr></tbody></table></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "OSI 参考模型中，负责分组路由与转发的是哪一层？",
+          "options": ["数据链路层", "网络层", "传输层", "会话层"],
+          "answer": 1,
+          "explanation": "网络层负责逻辑寻址（IP 地址）和分组路由转发。数据链路层负责成帧与 MAC 寻址；传输层负责端到端传输。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：传输层的两个典型协议是 TCP 和 ____。",
+          "answer": "UDP",
+          "accept": ["UDP", "udp"],
+          "explanation": "TCP 面向连接、可靠；UDP 无连接、尽力而为。"
+        }
+      ]
+    },
+    {
+      "id": "tcp-handshake",
+      "chapter": "第2章 · 传输层",
+      "title": "TCP 三次握手",
+      "sub": "为什么握手要三次？两次行不行？",
+      "goals": ["三次握手的报文顺序", "为什么需要第三次"],
+      "cards": [
+        {
+          "title": "三次握手过程",
+          "html": "<ol><li><strong>第一次：</strong>客户端发送 SYN，进入 SYN_SENT；</li><li><strong>第二次：</strong>服务器回复 SYN+ACK，进入 SYN_RCVD；</li><li><strong>第三次：</strong>客户端回复 ACK，双方进入 ESTABLISHED。</li></ol><p>记法：<span class=\"hl\">SYN → SYN+ACK → ACK</span>。</p>"
+        },
+        {
+          "title": "为什么不能只握手两次",
+          "html": "<p>如果只有两次握手，已失效的历史连接请求突然到达服务器，服务器会直接建立连接并分配资源，造成浪费。</p><p>第三次握手让客户端确认“服务器能收到我的确认”，同时防止旧连接请求造成资源浪费。</p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "TCP 建立连接时，第二次握手服务器发送的报文是？",
+          "options": ["SYN", "ACK", "SYN+ACK", "FIN"],
+          "answer": 2,
+          "explanation": "第一次客户端发 SYN，第二次服务器回 SYN+ACK，第三次客户端回 ACK。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：三次握手顺序是 SYN → SYN+ACK → ____。",
+          "answer": "ACK",
+          "accept": ["ACK", "ack"],
+          "explanation": "第三次握手是客户端发 ACK。"
+        }
+      ]
+    },
+    {
+      "id": "subnet",
+      "chapter": "第3章 · 网络层",
+      "title": "IP 地址与子网掩码",
+      "sub": "判断两个地址是否在同一网段，考试常考。",
+      "goals": ["网络号与主机号", "同网段判断方法"],
+      "cards": [
+        {
+          "title": "子网掩码怎么用",
+          "html": "<p>把 IP 地址和子网掩码都写成 32 位二进制，做<span class=\"hl\">按位与</span>，得到的结果就是<strong>网络号</strong>。</p><p>例：192.168.1.10 与 255.255.255.0 → 网络号 192.168.1.0。</p>"
+        },
+        {
+          "title": "判断是否同一网段",
+          "html": "<p>两个 IP 分别和同一个子网掩码做按位与，结果相同就在同一网段，否则不在。</p><p>例：192.168.1.10 和 192.168.1.20 掩码 255.255.255.0 → 都是 192.168.1.0，同网段。</p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "IP 地址 192.168.1.10、子网掩码 255.255.255.0，网络号是？",
+          "options": ["192.168.1.10", "192.168.1.0", "192.168.0.0", "192.168.255.0"],
+          "answer": 1,
+          "explanation": "按位与之后主机位为 0，得到网络号 192.168.1.0。"
+        },
+        {
+          "type": "choice",
+          "prompt": "下面哪组 IP 在子网掩码 255.255.255.0 下属于同一网段？",
+          "options": ["192.168.1.10 和 192.168.2.10", "10.0.0.1 和 10.0.1.1", "172.16.1.5 和 172.16.1.9", "172.16.1.5 和 172.16.2.9"],
+          "answer": 2,
+          "explanation": "掩码 255.255.255.0 时，前三段必须相同。只有 172.16.1.5 和 172.16.1.9 前三个字节一致。"
+        }
+      ]
+    },
+    {
+      "id": "http-code",
+      "chapter": "第4章 · 应用层",
+      "title": "HTTP 状态码",
+      "sub": "记住常见的几个就够了。",
+      "goals": ["2xx/3xx/4xx/5xx 含义", "常见状态码"],
+      "cards": [
+        {
+          "title": "五类状态码",
+          "html": "<ul><li><strong>1xx</strong> 信息提示；</li><li><strong>2xx</strong> 成功（如 200 OK）；</li><li><strong>3xx</strong> 重定向（如 301 永久、302 临时）；</li><li><strong>4xx</strong> 客户端错误（如 400 请求错误、403 禁止、404 未找到）；</li><li><strong>5xx</strong> 服务器错误（如 500 内部错误、502 网关错误）。</li></ul>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "HTTP 状态码 404 表示什么？",
+          "options": ["请求成功", "永久重定向", "客户端请求的资源未找到", "服务器内部错误"],
+          "answer": 2,
+          "explanation": "4xx 属于客户端错误，404 Not Found 表示请求的资源未找到。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：HTTP 状态码 500 属于 ____ 错误（填客户端或服务器）。",
+          "answer": "服务器",
+          "accept": ["服务器", "服务端", "server"],
+          "explanation": "5xx 表示服务器端错误，500 Internal Server Error。"
+        }
+      ]
+    }
+  ]
+}

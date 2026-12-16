@@ -1,0 +1,850 @@
+{
+  "id": "software-engineering",
+  "title": "软件工程导论",
+  "badge": "SE",
+  "subtitle": "第6版 · 期末重点",
+  "note": "按目录重点整理 · 共 12 课",
+  "theme": {},
+  "lessons": [
+    {
+      "id": "crisis",
+      "chapter": "第1章 · 软件工程学概述",
+      "title": "软件危机",
+      "sub": "软件为什么老出事？表现、原因、出路一次记清。",
+      "goals": [
+        "软件危机的定义",
+        "七个表现（记关键词）",
+        "产生原因与消除途径"
+      ],
+      "cards": [
+        {
+          "title": "软件危机是什么",
+          "html": "<p><strong>定义：</strong>在计算机软件的<span class=\"hl\">开发和维护过程中所遇到的一系列严重问题</span>。</p>\n      <p>通俗说：开发软件时老出事——<span class=\"hl\">超预算、延期、质量差、改不动</span>。1968 年北约（NATO）开会时提出这个词。</p>\n      <p>一句话记：<strong>软件危机 = 软件开发的成本、进度、质量全面失控。</strong></p>"
+        },
+        {
+          "title": "七个典型表现（记关键词）",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>关键词</th><th>表现</th></tr></thead>\n        <tbody>\n          <tr><td><strong>不准</strong></td><td>对开发<strong>成本和进度</strong>的估计常常很不准确</td></tr>\n          <tr><td><strong>不满</strong></td><td>用户对“已完成的”软件系统经常<strong>不满意</strong></td></tr>\n          <tr><td><strong>不靠</strong></td><td>软件产品质量往往<strong>靠不住</strong></td></tr>\n          <tr><td><strong>不维</strong></td><td>软件常常是<strong>不可维护</strong>的</td></tr>\n          <tr><td><strong>无文档</strong></td><td>软件通常没有适当的<strong>文档资料</strong></td></tr>\n          <tr><td><strong>成本涨</strong></td><td>软件成本在计算机系统总成本中所占比例<strong>逐年上升</strong></td></tr>\n          <tr><td><strong>产率慢</strong></td><td>软件开发<strong>生产率</strong>提高的速度远远跟不上应用普及的速度</td></tr>\n        </tbody></table></div>\n      <p>口诀：<span class=\"hl\">不准、不满、不靠、不维、无文档、成本涨、产率慢。</span></p>"
+        },
+        {
+          "title": "产生软件危机的原因（两条线）",
+          "html": "<p><span class=\"tag\">线索一</span><strong>与软件本身的特点有关</strong></p>\n      <ul><li>软件是<strong>逻辑部件</strong>，看不见摸不着；</li><li><strong>规模庞大、复杂度高</strong>。</li></ul>\n      <p><span class=\"tag\">线索二</span><strong>与开发和维护的方法不正确有关</strong></p>\n      <ul><li>忽视<strong>需求分析</strong>；</li><li>认为“软件开发就是写程序”，把范围想窄了；</li><li>轻视软件<strong>维护</strong>和<strong>文档</strong>。</li></ul>\n      <p>一句话：<span class=\"hl\">软件本身复杂 + 方法不对。</span></p>"
+        },
+        {
+          "title": "消除软件危机的途径",
+          "html": "<ol>\n        <li><strong>正确认识</strong>软件和软件开发的特点；</li>\n        <li>推广在实践中总结出来的成功<strong>技术和方法</strong>；</li>\n        <li>使用更好的软件<strong>工具</strong>；</li>\n        <li>借鉴其他工程领域的<strong>管理经验</strong>。</li>\n      </ol>\n      <p>易错点：<span class=\"hl\">危机不是硬件不够快</span>。多买电脑解决不了“需求没弄清、设计不合理、没有文档、代码改不动”的问题；出路是把开发当成“工程”来管。</p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "下列哪一项不属于软件危机的典型表现？",
+          "options": [
+            "对开发成本和进度的估计常常很不准确",
+            "用户对已完成的软件经常不满意",
+            "硬件价格逐年下降",
+            "软件通常没有适当的文档资料"
+          ],
+          "answer": 2,
+          "explanation": "硬件降价与软件危机无关。七个表现是：成本进度估计不准、用户不满意、质量靠不住、不可维护、没有文档、软件成本占比上升、生产率提高慢。"
+        },
+        {
+          "type": "choice",
+          "prompt": "“软件开发就是写程序”这种认识会导致什么后果？",
+          "options": [
+            "属于软件危机产生的原因之一：开发和维护方法不正确",
+            "提高开发效率，是提倡的做法",
+            "说明软件是逻辑部件，看不见摸不着",
+            "属于消除软件危机的途径"
+          ],
+          "answer": 0,
+          "explanation": "软件开发不只是写程序，还包括需求分析、设计、测试、维护、写文档。把它当成“就是写程序”，是开发和维护方法不正确的典型表现。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：软件是____部件，看不见摸不着，规模庞大、复杂度高。",
+          "answer": "逻辑",
+          "accept": [
+            "逻辑"
+          ],
+          "explanation": "软件是逻辑部件，这是软件危机产生原因中“软件本身的特点”那一半。"
+        }
+      ]
+    },
+    {
+      "id": "se",
+      "chapter": "第1章 · 软件工程学概述",
+      "title": "软件工程",
+      "sub": "定义、三要素、两种方法学、七条基本原理。",
+      "goals": [
+        "软件工程的定义",
+        "三要素：方法、工具、过程",
+        "七条基本原理"
+      ],
+      "cards": [
+        {
+          "title": "软件工程的定义（照背）",
+          "html": "<p>软件工程是<strong>应用工程的概念、原理、技术和方法</strong>来开发和维护软件，把经过时间考验而证明正确的<strong>管理技术</strong>和当前能够得到的最好的<strong>技术方法</strong>结合起来，<span class=\"hl\">经济地开发出高质量的软件并有效地维护它</span>。</p>\n      <p>拆成四个关键词：<strong>工程化、管理、技术、经济地开发高质量软件</strong>。</p>"
+        },
+        {
+          "title": "三要素：方法、工具、过程",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>要素</th><th>是什么</th><th>例子</th></tr></thead>\n        <tbody>\n          <tr><td><strong>方法</strong></td><td>完成软件开发的“技术做法”，<strong>告诉你怎么做</strong></td><td>结构化分析、面向对象方法</td></tr>\n          <tr><td><strong>工具</strong></td><td>支撑方法的软件，<strong>帮你做</strong>（自动或半自动）</td><td>建模工具、测试工具、编译器</td></tr>\n          <tr><td><strong>过程</strong></td><td>把方法和工具串起来的工作步骤，<strong>规定按什么顺序做</strong></td><td>需求→设计→编码→测试→维护</td></tr>\n        </tbody></table></div>\n      <p>记法：<span class=\"hl\">方法告诉你怎么做，工具帮你做，过程规定按什么顺序做。</span></p>"
+        },
+        {
+          "title": "两条主流方法学：传统 vs 面向对象",
+          "html": "<ul>\n        <li><strong>传统方法学</strong>（结构化方法学）：面向<strong>过程</strong>，把<strong>数据和处理分开</strong>；核心是“自顶向下、逐步求精”；分结构化分析、结构化设计、结构化编程。</li>\n        <li><strong>面向对象方法学</strong>：<strong>以对象为中心</strong>，把数据和对数据的操作<strong>封装</strong>在一起，支持<strong>继承、多态</strong>，利于<strong>复用</strong>和<strong>维护</strong>。</li>\n      </ul>\n      <p>一句话区别：<span class=\"hl\">传统方法学把数据和处理分开；面向对象把数据和操作封在一起。</span></p>"
+        },
+        {
+          "title": "软件工程七条基本原理",
+          "html": "<ol>\n        <li>用<strong>分阶段的生命周期计划</strong>严格管理；</li>\n        <li>坚持进行<strong>阶段评审</strong>；</li>\n        <li>实行严格的<strong>产品控制</strong>；</li>\n        <li>采用<strong>现代程序设计技术</strong>；</li>\n        <li>结果应能<strong>清楚地审查</strong>；</li>\n        <li>开发小组的人员应该<strong>少而精</strong>；</li>\n        <li>承认<strong>不断改进</strong>软件工程实践的必要性。</li>\n      </ol>\n      <p>口诀：<span class=\"hl\">计划管理、阶段评审、产品控制、现代技术、结果可查、人员少精、持续改进。</span></p>\n      <p>和“质量把关”最直接相关：<strong>阶段评审</strong>、<strong>结果应能清楚地审查</strong>；和“人员”相关：<strong>少而精</strong>。</p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "软件工程方法学的三要素是？",
+          "options": [
+            "需求、设计、测试",
+            "方法、工具、过程",
+            "数据、程序、文档",
+            "人员、进度、成本"
+          ],
+          "answer": 1,
+          "explanation": "三要素是方法、工具、过程。方法告诉你怎么做，工具帮你做，过程规定按什么顺序做。"
+        },
+        {
+          "type": "choice",
+          "prompt": "“用分阶段的生命周期计划严格管理”属于？",
+          "options": [
+            "软件工程的基本原理",
+            "软件危机的表现",
+            "软件生命周期的阶段",
+            "维护的类型"
+          ],
+          "answer": 0,
+          "explanation": "这是软件工程七条基本原理的第一条。七条口诀：计划管理、阶段评审、产品控制、现代技术、结果可查、人员少精、持续改进。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：开发小组的人员应该____（四个字）。",
+          "answer": "少而精",
+          "accept": [
+            "少而精"
+          ],
+          "explanation": "七条基本原理第六条：开发小组的人员应该少而精。"
+        }
+      ]
+    },
+    {
+      "id": "lifecycle",
+      "chapter": "第1章 · 软件工程学概述",
+      "title": "软件生命周期",
+      "sub": "三个时期、八个阶段，以及维护的四种类型。",
+      "goals": [
+        "三个时期、八个阶段",
+        "每个阶段回答什么问题",
+        "维护的四种类型"
+      ],
+      "cards": [
+        {
+          "title": "三个时期、八个阶段（总览）",
+          "html": "<div class=\"flow\">\n        <span class=\"step def\">问题定义</span><span class=\"arrow\">→</span>\n        <span class=\"step def\">可行性研究</span><span class=\"arrow\">→</span>\n        <span class=\"step def\">需求分析</span><span class=\"arrow\">→</span>\n        <span class=\"step dev\">总体设计</span><span class=\"arrow\">→</span>\n        <span class=\"step dev\">详细设计</span><span class=\"arrow\">→</span>\n        <span class=\"step dev\">编码和单元测试</span><span class=\"arrow\">→</span>\n        <span class=\"step dev\">综合测试</span><span class=\"arrow\">→</span>\n        <span class=\"step mnt\">维护</span>\n      </div>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>时期</th><th>包含的阶段</th></tr></thead>\n        <tbody>\n          <tr><td><strong>软件定义期</strong></td><td>问题定义、可行性研究、需求分析</td></tr>\n          <tr><td><strong>软件开发期</strong></td><td>总体设计、详细设计、编码和单元测试、综合测试</td></tr>\n          <tr><td><strong>软件维护期</strong></td><td>维护</td></tr>\n        </tbody></table></div>\n      <p>再记一句：<span class=\"hl\">每个阶段结束都要有文档，上一阶段的文档是下一阶段的输入。</span></p>"
+        },
+        {
+          "title": "软件定义期：做什么、能不能做",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>阶段</th><th>要回答的问题</th><th>产出</th></tr></thead>\n        <tbody>\n          <tr><td><strong>问题定义</strong></td><td>要解决的问题是什么？</td><td>问题定义报告（性质、目标、规模）</td></tr>\n          <tr><td><strong>可行性研究</strong></td><td>能不能做、值不值得做？</td><td>可行性研究报告</td></tr>\n          <tr><td><strong>需求分析</strong></td><td>系统必须做什么？</td><td><strong>需求规格说明书</strong></td></tr>\n        </tbody></table></div>\n      <p>可行性研究从四个方面看：<span class=\"hl\">技术、经济、操作、法律</span>——做得到吗、划算吗、用户会用吗、合法吗。</p>"
+        },
+        {
+          "title": "软件开发期：怎么做、做出来",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>阶段</th><th>要回答的问题</th><th>产出</th></tr></thead>\n        <tbody>\n          <tr><td><strong>总体设计</strong>（概要设计）</td><td>软件由哪些模块组成？结构怎样？</td><td>总体设计说明书</td></tr>\n          <tr><td><strong>详细设计</strong></td><td>每个模块内部具体怎么实现？</td><td>详细设计说明书</td></tr>\n          <tr><td><strong>编码和单元测试</strong></td><td>写成程序，逐个模块测</td><td>源程序、单元测试报告</td></tr>\n          <tr><td><strong>综合测试</strong></td><td>集成后是否满足需求？</td><td>测试报告、可交付的软件</td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "软件维护期：维护的四种类型",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>类型</th><th>做什么</th><th>例子</th></tr></thead>\n        <tbody>\n          <tr><td><strong>改正性维护</strong></td><td>改掉发现的错误</td><td>修复算错成绩的 bug</td></tr>\n          <tr><td><strong>适应性维护</strong></td><td>适应环境变化</td><td>换操作系统、换硬件</td></tr>\n          <tr><td><strong>完善性维护</strong></td><td>增加新功能、提高性能（<strong>占比最大</strong>）</td><td>加一个导出 Excel 的功能</td></tr>\n          <tr><td><strong>预防性维护</strong></td><td>为将来更好维护而提前改造</td><td>给老代码补文档、重构</td></tr>\n        </tbody></table></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "软件生命周期的八个阶段，顺序正确的是？",
+          "options": [
+            "问题定义 → 需求分析 → 可行性研究 → 总体设计 → …",
+            "问题定义 → 可行性研究 → 需求分析 → 总体设计 → 详细设计 → 编码和单元测试 → 综合测试 → 维护",
+            "需求分析 → 问题定义 → 可行性研究 → 总体设计 → …",
+            "问题定义 → 可行性研究 → 总体设计 → 需求分析 → …"
+          ],
+          "answer": 1,
+          "explanation": "记住顺序：问题定义 → 可行性研究 → 需求分析 → 总体设计 → 详细设计 → 编码和单元测试 → 综合测试 → 维护。前三个属于软件定义期，中间四个属于软件开发期，最后是维护期。"
+        },
+        {
+          "type": "choice",
+          "prompt": "用户说“系统要加一个导出 Excel 的功能”，这属于哪种维护？",
+          "options": [
+            "改正性维护",
+            "适应性维护",
+            "完善性维护",
+            "预防性维护"
+          ],
+          "answer": 2,
+          "explanation": "增加新功能、提高性能属于完善性维护。改正性是改错误；适应性是适应环境变化；预防性是为将来更好维护而提前改造。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：需求分析阶段结束时交出的文档是____。",
+          "answer": "需求规格说明书",
+          "accept": [
+            "需求规格说明书",
+            "需求规格说明"
+          ],
+          "explanation": "需求分析要回答“系统必须做什么”，产出是需求规格说明书。"
+        }
+      ]
+    },
+    {
+      "id": "process1",
+      "chapter": "第1章 · 软件工程学概述",
+      "title": "软件过程模型（上）",
+      "sub": "瀑布、快速原型、增量、螺旋，四种模型一句话记清。",
+      "goals": [
+        "瀑布模型的三个特点与缺点",
+        "原型的适用场合",
+        "螺旋模型的四个活动"
+      ],
+      "cards": [
+        {
+          "title": "过程模型是什么",
+          "html": "<p><strong>软件过程模型</strong>就是“软件开发按什么套路走”。</p>\n      <p>考试最爱考两种题型：<span class=\"hl\">给一段特点描述，问是哪种模型</span>；以及<span class=\"hl\">模型之间的对比</span>。</p>"
+        },
+        {
+          "title": "瀑布模型",
+          "html": "<p><strong>核心：</strong>阶段像瀑布一样一个接一个往下流：需求 → 设计 → 编码 → 测试 → 维护，每个阶段做完并评审后才进入下一个。</p>\n      <p><strong>三个特点</strong>（照背）：</p>\n      <ol>\n        <li><strong>阶段间具有顺序性和依赖性</strong>：前一阶段完成，后一阶段才能开始；前一阶段的文档是后一阶段的输入；</li>\n        <li><strong>推迟实现的观点</strong>：编码尽量往后放，先把需求和设计想清楚，避免过早写代码；</li>\n        <li><strong>质量保证的观点</strong>：每个阶段结束都要评审，有文档，发现问题尽早改。</li>\n      </ol>\n      <p><strong>优点：</strong>规范、有文档、好管理，适合<strong>需求明确、稳定</strong>的项目。</p>\n      <p><strong>缺点：</strong>太理想化，<span class=\"hl\">用户到项目后期才看到产品</span>，中间发现需求错了改起来很贵，<strong>难以适应需求变化</strong>。</p>"
+        },
+        {
+          "title": "快速原型模型",
+          "html": "<p><strong>核心：</strong>先快速做出一个能运行、很粗糙的“原型”给用户试用，用户提意见，再改，反复几轮把需求弄清楚，然后开发正式产品。</p>\n      <ul>\n        <li><strong>适合：</strong><span class=\"hl\">需求不明确</span>的项目；</li>\n        <li><strong>关键：</strong>原型是<strong>获取需求</strong>的手段，用完可以扔掉，核心是“<strong>快</strong>”。</li>\n      </ul>\n      <p>对比瀑布：瀑布要求一开始就弄清需求；原型是让用户在试用中逐渐弄清楚需求。</p>"
+        },
+        {
+          "title": "增量模型",
+          "html": "<p><strong>核心：</strong>把软件分成若干“增量构件”，<span class=\"hl\">分批开发、逐个交付</span>。先做一个核心产品，之后每次增加一块，每次交付的都是能用的产品。</p>\n      <ul>\n        <li>第一个增量通常是<strong>核心产品</strong>，能完成基本功能；</li>\n        <li>后面的增量逐步加功能；</li>\n        <li>需要<strong>开放式体系结构</strong>，方便往里面加东西。</li>\n      </ul>\n      <p><strong>优点：</strong>用户可以较早用上部分功能；风险分散。</p>"
+        },
+        {
+          "title": "螺旋模型（常考）",
+          "html": "<p><strong>核心：</strong><span class=\"hl\">瀑布模型 + 快速原型模型 + 风险分析</span>。每一圈都走四步：</p>\n      <ol>\n        <li><strong>制定计划</strong>：定目标、方案、约束；</li>\n        <li><strong>风险分析</strong>：评估风险、想办法消除风险；</li>\n        <li><strong>实施工程</strong>：开发和验证；</li>\n        <li><strong>客户评估</strong>：评价开发成果，决定是否进入下一圈。</li>\n      </ol>\n      <p><strong>特点：</strong>每转一圈风险降低一层，把<strong>风险分析</strong>放在突出位置。</p>\n      <p><strong>适合：</strong><span class=\"hl\">大型、复杂、高风险</span>的项目。</p>"
+        },
+        {
+          "title": "四个模型对比（必背表）",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>模型</th><th>一句话</th><th>适合什么项目</th><th>最大特点 / 缺点</th></tr></thead>\n        <tbody>\n          <tr><td><strong>瀑布</strong></td><td>顺序往下，阶段评审</td><td>需求明确、稳定</td><td>用户后期才见产品，难适应变化</td></tr>\n          <tr><td><strong>快速原型</strong></td><td>先做原型，边试边改</td><td>需求不明确</td><td>核心是“快”，原型用来获取需求</td></tr>\n          <tr><td><strong>增量</strong></td><td>分块开发，逐个交付</td><td>可分批交付</td><td>每次交付可用产品；要开放式结构</td></tr>\n          <tr><td><strong>螺旋</strong></td><td>瀑布+原型+风险分析</td><td>大型、复杂、高风险</td><td>突出风险分析，四活动一圈一圈</td></tr>\n        </tbody></table></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "“阶段间具有顺序性和依赖性、推迟实现、质量保证”是哪个模型的三个特点？",
+          "options": [
+            "快速原型模型",
+            "瀑布模型",
+            "增量模型",
+            "螺旋模型"
+          ],
+          "answer": 1,
+          "explanation": "这是瀑布模型的三个特点：顺序性和依赖性、推迟实现、质量保证（每阶段评审）。"
+        },
+        {
+          "type": "choice",
+          "prompt": "需求不明确、需要用户在试用中逐步弄清需求的项目，最适合哪种模型？",
+          "options": [
+            "瀑布模型",
+            "快速原型模型",
+            "喷泉模型",
+            "微软过程"
+          ],
+          "answer": 1,
+          "explanation": "快速原型模型先做出可运行的原型给用户试用，边试边改，适合需求不明确的场合。瀑布模型要求一开始就弄清需求。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：螺旋模型的四个活动是制定计划、风险分析、实施工程、____。",
+          "answer": "客户评估",
+          "accept": [
+            "客户评估",
+            "客户评价"
+          ],
+          "explanation": "螺旋模型每一圈四个活动：制定计划、风险分析、实施工程、客户评估。它把风险分析放在突出位置，适合大型、复杂、高风险项目。"
+        }
+      ]
+    },
+    {
+      "id": "process2",
+      "chapter": "第1章 · 软件工程学概述",
+      "title": "软件过程模型（下）",
+      "sub": "喷泉、RUP、敏捷与极限编程、微软过程。",
+      "goals": [
+        "喷泉模型与 RUP",
+        "敏捷宣言四条价值观",
+        "XP 典型实践",
+        "八种模型总表"
+      ],
+      "cards": [
+        {
+          "title": "喷泉模型",
+          "html": "<p><strong>核心：</strong>面向对象开发的模型，两个关键词：<span class=\"hl\">迭代、无间隙</span>。</p>\n      <ul>\n        <li><strong>迭代</strong>：各阶段不是一次走完，而是反复、多次、逐渐精细化，分析、设计、实现之间来回；</li>\n        <li><strong>无间隙</strong>：各阶段之间没有明显界限，不像瀑布模型那样严格分开。</li>\n      </ul>\n      <p>记法：<span class=\"hl\">喷泉模型 = 面向对象 + 迭代 + 无间隙。</span></p>"
+        },
+        {
+          "title": "Rational 统一过程（RUP）",
+          "html": "<p><strong>三个关键词：</strong>用例驱动、以体系结构为中心、迭代和增量。</p>\n      <p><strong>四个阶段（按顺序）：</strong></p>\n      <div class=\"flow\">\n        <span class=\"step def\">初始阶段</span><span class=\"arrow\">→</span>\n        <span class=\"step def\">细化阶段</span><span class=\"arrow\">→</span>\n        <span class=\"step dev\">构造阶段</span><span class=\"arrow\">→</span>\n        <span class=\"step mnt\">移交阶段</span>\n      </div>\n      <ul>\n        <li><strong>初始</strong>：确定项目范围和目标，可否立项；</li>\n        <li><strong>细化</strong>：建立体系结构，细化需求，评估风险；</li>\n        <li><strong>构造</strong>：实现并测试产品；</li>\n        <li><strong>移交</strong>：交付给用户使用。</li>\n      </ul>\n      <p>每个阶段都包含多个迭代，每个迭代里都做需求、分析、设计、实现、测试。记法：<span class=\"hl\">初始 → 细化 → 构造 → 移交。</span></p>"
+        },
+        {
+          "title": "敏捷过程与极限编程（XP）",
+          "html": "<p><strong>敏捷的核心思想：</strong>轻量、快速、<strong>拥抱变化</strong>，少写面面俱到的文档，多出能工作的软件。</p>\n      <p><strong>敏捷宣言四条价值观：</strong></p>\n      <ol>\n        <li><strong>个体和交互</strong> 胜过 过程和工具；</li>\n        <li><strong>可以工作的软件</strong> 胜过 面面俱到的文档；</li>\n        <li><strong>客户合作</strong> 胜过 合同谈判；</li>\n        <li><strong>响应变化</strong> 胜过 遵循计划。</li>\n      </ol>\n      <p>注意：不是右边不重要，而是<strong>左边比右边更有价值</strong>。</p>\n      <p><strong>极限编程（XP）的典型实践：</strong></p>\n      <ul>\n        <li><strong>测试先行</strong>：先写测试，再写代码；</li>\n        <li><strong>结对编程</strong>：两人一台电脑，一个写一个看，随时交换角色；</li>\n        <li><strong>重构</strong>：不断改进代码结构，不改变功能；</li>\n        <li><strong>持续集成</strong>：频繁集成，每天多次；</li>\n        <li><strong>小型发布</strong>、<strong>简单设计</strong>。</li>\n      </ul>"
+        },
+        {
+          "title": "微软过程",
+          "html": "<ul>\n        <li>把大项目分成若干<strong>里程碑</strong>，每个里程碑交付一个可用的版本；</li>\n        <li>强调<strong>每日构建（daily build）</strong>：每天把最新代码集成编译一遍，随时保证能跑。</li>\n      </ul>"
+        },
+        {
+          "title": "八种模型总表",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>模型</th><th>关键词</th><th>适合</th></tr></thead>\n        <tbody>\n          <tr><td><strong>瀑布</strong></td><td>顺序、评审、文档</td><td>需求明确稳定</td></tr>\n          <tr><td><strong>快速原型</strong></td><td>先做原型，边试用边改</td><td>需求不明确</td></tr>\n          <tr><td><strong>增量</strong></td><td>分块、逐个交付</td><td>可分批交付</td></tr>\n          <tr><td><strong>螺旋</strong></td><td>瀑布+原型+风险分析，四个活动</td><td>大型、高风险</td></tr>\n          <tr><td><strong>喷泉</strong></td><td>迭代、无间隙</td><td>面向对象</td></tr>\n          <tr><td><strong>RUP</strong></td><td>用例驱动、体系结构为中心、迭代增量，四阶段</td><td>大中型项目</td></tr>\n          <tr><td><strong>敏捷 / XP</strong></td><td>拥抱变化、四条价值观、测试先行、结对编程</td><td>需求变化快、小团队</td></tr>\n          <tr><td><strong>微软过程</strong></td><td>每日构建、里程碑</td><td>大规模产品开发</td></tr>\n        </tbody></table></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "喷泉模型的两个主要特点是？它对应哪种开发方法？",
+          "options": [
+            "顺序与评审；结构化方法",
+            "迭代与无间隙；面向对象方法",
+            "分块交付；增量模型",
+            "风险分析；螺旋模型"
+          ],
+          "answer": 1,
+          "explanation": "喷泉模型是面向对象开发的模型，特点是迭代、无间隙。"
+        },
+        {
+          "type": "choice",
+          "prompt": "RUP 的四个阶段按顺序是？",
+          "options": [
+            "初始 → 构造 → 细化 → 移交",
+            "初始 → 细化 → 构造 → 移交",
+            "细化 → 初始 → 构造 → 移交",
+            "初始 → 细化 → 移交 → 构造"
+          ],
+          "answer": 1,
+          "explanation": "RUP 四阶段：初始 → 细化 → 构造 → 移交。每个阶段都包含多个迭代。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：XP 里“两个人一台电脑写代码”的实践叫____。",
+          "answer": "结对编程",
+          "accept": [
+            "结对编程",
+            "结对"
+          ],
+          "explanation": "XP 典型实践：测试先行、结对编程、重构、持续集成、小型发布、简单设计。"
+        }
+      ]
+    },
+    {
+      "id": "dfd",
+      "chapter": "第2章 · 可行性研究 / 第3章 · 需求分析",
+      "title": "数据流图（DFD）",
+      "sub": "四个基本符号、画法规则，以及和系统流程图的区别。",
+      "goals": [
+        "数据流图四个基本符号",
+        "父图子图平衡等规则",
+        "数据字典与系统流程图对比"
+      ],
+      "cards": [
+        {
+          "title": "数据流图是干什么的",
+          "html": "<p><strong>数据流图</strong>是需求分析阶段用的工具，画的是<span class=\"hl\">数据怎样在系统里流动、被加工、存起来</span>。</p>\n      <p>它只画“数据流和加工”，属于<strong>逻辑模型</strong>，不关心用什么设备、什么程序实现。</p>"
+        },
+        {
+          "title": "四个基本符号（必背）",
+          "html": "<div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 130\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"数据流图四个基本符号\">\n        <rect class=\"f-box\" x=\"22\" y=\"22\" width=\"120\" height=\"62\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"82\" y=\"50\" text-anchor=\"middle\">读者</text>\n        <text class=\"f-l\" x=\"82\" y=\"68\" text-anchor=\"middle\">外部实体</text>\n        <rect class=\"f-soft\" x=\"172\" y=\"22\" width=\"120\" height=\"62\" rx=\"18\"/>\n        <text class=\"f-t\" x=\"232\" y=\"50\" text-anchor=\"middle\">借书处理</text>\n        <text class=\"f-l\" x=\"232\" y=\"68\" text-anchor=\"middle\">加工</text>\n        <path class=\"f-box\" d=\"M328 22 H446 V84 H328 M328 22 V28 M446 22 V28\"/>\n        <text class=\"f-t\" x=\"388\" y=\"50\" text-anchor=\"middle\">图书表</text>\n        <text class=\"f-l\" x=\"388\" y=\"68\" text-anchor=\"middle\">数据存储</text>\n        <line class=\"f-arrow\" x1=\"502\" y1=\"53\" x2=\"606\" y2=\"53\" marker-end=\"url(#dfdArrow)\"/>\n        <text class=\"f-t\" x=\"554\" y=\"40\" text-anchor=\"middle\">借书请求</text>\n        <text class=\"f-l\" x=\"554\" y=\"72\" text-anchor=\"middle\">数据流</text>\n        <defs><marker id=\"dfdArrow\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7\" refY=\"4.5\" orient=\"auto\"><path d=\"M0 0 L9 4.5 L0 9 Z\" fill=\"#4b5a70\"/></marker></defs>\n      </svg><div class=\"fig-cap\">数据流图四符号：正方形 / 圆角矩形 / 开口矩形 / 带箭头线</div></div>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>成分</th><th>图形</th><th>它是什么</th><th>举例</th></tr></thead>\n        <tbody>\n          <tr><td><strong>外部实体</strong></td><td>正方形（或立方体）</td><td>系统之外的人或部门，数据的源头或去向</td><td>读者、教务处</td></tr>\n          <tr><td><strong>加工</strong></td><td>圆角矩形（或圆形）</td><td>对数据做处理、变换</td><td>验证读者、计算成绩</td></tr>\n          <tr><td><strong>数据存储</strong></td><td>开口矩形（两条平行横线）</td><td>存放数据的地方</td><td>图书表、成绩表</td></tr>\n          <tr><td><strong>数据流</strong></td><td>带箭头的线</td><td>流动的数据（不是控制命令）</td><td>借书请求、成绩单</td></tr>\n        </tbody></table></div>\n      <p>记法：<span class=\"hl\">方框是外部，圆角是加工，开口是存储，箭头是数据流。</span></p>"
+        },
+        {
+          "title": "画法规则（简答题常考）",
+          "html": "<ol>\n        <li><strong>自顶向下、逐层分解</strong>：顶层把整个系统看成一个加工，再一层层往下拆；</li>\n        <li><strong>父图和子图平衡</strong>：父图里某个加工的输入、输出数据流，必须和它的子图一致，不能多也不能少；</li>\n        <li><strong>每个加工至少一个输入和一个输出</strong>：只进不出、只出不进都不对；</li>\n        <li><strong>起有意义的名字</strong>：数据流用名词（“借书请求”），加工用“动词+名词”（“验证读者”）；</li>\n        <li><strong>数据存储和外部实体之间不能直接连线</strong>，中间必须经过加工。</li>\n      </ol>"
+        },
+        {
+          "title": "数据流图 vs 系统流程图",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th></th><th>数据流图</th><th>系统流程图</th></tr></thead>\n        <tbody>\n          <tr><td><strong>性质</strong></td><td><strong>逻辑模型</strong>，只表示数据流和加工</td><td><strong>物理模型</strong>，表示程序、文档、设备等实际组成</td></tr>\n          <tr><td><strong>是否表示控制流</strong></td><td>不表示控制流，只画数据流</td><td>可以表示控制流程</td></tr>\n          <tr><td><strong>用在哪个阶段</strong></td><td>需求分析</td><td>可行性研究阶段，描绘系统概貌</td></tr>\n        </tbody></table></div>\n      <p>记法：<span class=\"hl\">数据流图看“数据怎么流”，系统流程图看“系统由哪些东西组成”。</span></p>"
+        },
+        {
+          "title": "数据字典（配套工具）",
+          "html": "<p>数据流图配上<strong>数据字典</strong>才完整：数据字典给图里的每个数据流、数据项、数据存储、加工下定义。</p>\n      <p>常见符号：</p>\n      <ul>\n        <li><span class=\"formula\">=</span> 定义为，如 <span class=\"formula\">借书请求 = 读者证号 + 书号</span></li>\n        <li><span class=\"formula\">+</span> 和（连接）</li>\n        <li><span class=\"formula\">[A | B]</span> 或（选一）</li>\n        <li><span class=\"formula\">{ }</span> 重复　<span class=\"formula\">( )</span> 可选　<span class=\"formula\">\" \"</span> 字符串</li>\n      </ul>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "数据流图中的“数据存储”用什么图形表示？",
+          "options": [
+            "正方形",
+            "圆角矩形或圆形",
+            "开口矩形（两条平行横线）",
+            "带箭头的线"
+          ],
+          "answer": 2,
+          "explanation": "四个符号：外部实体用正方形（立方体），加工用圆角矩形（圆形），数据存储用开口矩形（两条平行横线），数据流用带箭头的线。"
+        },
+        {
+          "type": "choice",
+          "prompt": "关于数据流图，下列说法错误的是？",
+          "options": [
+            "它是逻辑模型，只表示数据流和加工",
+            "父图和子图必须平衡",
+            "数据存储和外部实体之间可以直接连线",
+            "每个加工至少有一个输入和一个输出"
+          ],
+          "answer": 2,
+          "explanation": "数据存储和外部实体之间不能直接连线，中间必须经过加工。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：数据流图是逻辑模型，系统流程图是____模型。",
+          "answer": "物理",
+          "accept": [
+            "物理"
+          ],
+          "explanation": "数据流图是逻辑模型，只看数据怎么流；系统流程图是物理模型，看系统由哪些程序、文档、设备组成。"
+        }
+      ]
+    },
+    {
+      "id": "er",
+      "chapter": "第3章 · 需求分析",
+      "title": "实体联系图（E-R 图）",
+      "sub": "三符号、三种联系类型，给需求就能画。",
+      "goals": [
+        "实体、联系、属性三个符号",
+        "1:1、1:n、m:n",
+        "E-R 图画图步骤"
+      ],
+      "cards": [
+        {
+          "title": "E-R 图是干什么的",
+          "html": "<p>现实世界里有哪几种“东西”（<strong>实体</strong>）、每种东西有什么特征（<strong>属性</strong>）、彼此之间是什么关系（<strong>联系</strong>），用图表示出来。</p>\n      <p>它是需求分析阶段建立的<strong>数据模型</strong>。</p>"
+        },
+        {
+          "title": "三个基本符号（必背）",
+          "html": "<div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 130\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"E-R 图三个基本符号\">\n        <rect class=\"f-box\" x=\"30\" y=\"28\" width=\"118\" height=\"58\" rx=\"3\"/>\n        <text class=\"f-t\" x=\"89\" y=\"62\" text-anchor=\"middle\">学生</text>\n        <text class=\"f-l\" x=\"89\" y=\"108\" text-anchor=\"middle\">矩形 = 实体</text>\n        <polygon class=\"f-amber\" points=\"232,28 292,57 232,86 172,57\"/>\n        <text class=\"f-t\" x=\"232\" y=\"62\" text-anchor=\"middle\">选修</text>\n        <text class=\"f-l\" x=\"232\" y=\"108\" text-anchor=\"middle\">菱形 = 联系</text>\n        <ellipse class=\"f-green\" cx=\"398\" cy=\"57\" rx=\"52\" ry=\"28\"/>\n        <text class=\"f-t\" x=\"398\" y=\"62\" text-anchor=\"middle\">姓名</text>\n        <text class=\"f-l\" x=\"398\" y=\"108\" text-anchor=\"middle\">椭圆 = 属性</text>\n        <text class=\"f-name\" x=\"540\" y=\"50\" text-anchor=\"middle\">1 : 1</text>\n        <text class=\"f-name\" x=\"540\" y=\"72\" text-anchor=\"middle\">1 : n　m : n</text>\n        <text class=\"f-l\" x=\"540\" y=\"108\" text-anchor=\"middle\">联系类型标在连线旁</text>\n      </svg><div class=\"fig-cap\">E-R 图三符号与联系类型</div></div>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>成分</th><th>图形</th></tr></thead>\n        <tbody>\n          <tr><td><strong>实体</strong></td><td><strong>矩形</strong></td></tr>\n          <tr><td><strong>联系</strong></td><td><strong>菱形</strong></td></tr>\n          <tr><td><strong>属性</strong></td><td><strong>椭圆</strong>（或圆形）</td></tr>\n        </tbody></table></div>\n      <p>联系的类型有三种：<strong>一对一（1:1）、一对多（1:n）、多对多（m:n）</strong>，标在联系旁边的连线上。能唯一标识实体的属性叫<strong>码</strong>，在属性名下画横线。</p>"
+        },
+        {
+          "title": "画图步骤",
+          "html": "<ol>\n        <li>确定<strong>实体</strong>；</li>\n        <li>确定每个实体的<strong>属性</strong>；</li>\n        <li>确定实体之间的<strong>联系</strong>及联系类型；</li>\n        <li>画出 E-R 图并标上 1:1、1:n、m:n。</li>\n      </ol>"
+        },
+        {
+          "title": "例：学生选课",
+          "html": "<div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"学生选课 E-R 图\">\n        <defs><marker id=\"erArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#7a8699\"/></marker></defs>\n        <line class=\"f-line\" x1=\"145\" y1=\"100\" x2=\"290\" y2=\"100\"/>\n        <line class=\"f-line\" x1=\"410\" y1=\"100\" x2=\"534\" y2=\"100\"/>\n        <text class=\"f-name\" x=\"215\" y=\"90\">m</text>\n        <text class=\"f-name\" x=\"455\" y=\"90\">n</text>\n        <rect class=\"f-box\" x=\"35\" y=\"68\" width=\"110\" height=\"64\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"90\" y=\"96\" text-anchor=\"middle\">学生</text>\n        <text class=\"f-l\" x=\"90\" y=\"114\" text-anchor=\"middle\">学号、姓名</text>\n        <polygon class=\"f-amber\" points=\"350,65 420,100 350,135 280,100\"/>\n        <text class=\"f-t\" x=\"350\" y=\"105\" text-anchor=\"middle\">选修</text>\n        <rect class=\"f-box\" x=\"534\" y=\"68\" width=\"100\" height=\"64\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"584\" y=\"96\" text-anchor=\"middle\">课程</text>\n        <text class=\"f-l\" x=\"584\" y=\"114\" text-anchor=\"middle\">课程号、课程名</text>\n        <ellipse class=\"f-green\" cx=\"350\" cy=\"170\" rx=\"46\" ry=\"22\"/>\n        <text class=\"f-t\" x=\"350\" y=\"175\" text-anchor=\"middle\">成绩</text>\n        <line class=\"f-line\" x1=\"350\" y1=\"135\" x2=\"350\" y2=\"148\"/>\n      </svg><div class=\"fig-cap\">学生 m : n 课程，联系“选修”自身带属性“成绩”</div></div>\n      <ul>\n        <li>实体：<strong>学生</strong>（学号、姓名、性别），<strong>课程</strong>（课程号、课程名、学分）；</li>\n        <li>联系：学生与课程之间是“选修”，类型 <span class=\"hl\">m : n</span>；联系“选修”自身还有一个属性“成绩”。</li>\n      </ul>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "E-R 图中实体、联系、属性分别用什么图形表示？",
+          "options": [
+            "矩形、菱形、椭圆",
+            "椭圆、矩形、菱形",
+            "圆角矩形、菱形、正方形",
+            "正方形、圆形、三角形"
+          ],
+          "answer": 0,
+          "explanation": "实体用矩形，联系用菱形，属性用椭圆（圆形）。"
+        },
+        {
+          "type": "choice",
+          "prompt": "一个学生可以选多门课，一门课可以被多个学生选，学生和课程之间的联系类型是？",
+          "options": [
+            "1:1",
+            "1:n",
+            "n:1",
+            "m:n"
+          ],
+          "answer": 3,
+          "explanation": "多对多 m:n。E-R 图中在联系菱形的两条连线上分别标 m 和 n。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：E-R 图中能唯一标识实体的属性叫____（一个字）。",
+          "answer": "码",
+          "accept": [
+            "码",
+            "键",
+            "主码",
+            "主键"
+          ],
+          "explanation": "能唯一标识实体的属性叫码，在属性名下画横线。"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "chapter": "第3章 · 需求分析",
+      "title": "状态转换图",
+      "sub": "状态、事件、转换，用图形描述系统的行为。",
+      "goals": [
+        "状态、事件、转换",
+        "初态、终态、状态、转换的符号",
+        "根据描述画图"
+      ],
+      "cards": [
+        {
+          "title": "状态转换图是干什么的",
+          "html": "<p>画一个系统或对象“有哪几种<strong>状态</strong>”，以及什么<strong>事件</strong>会让它从一种状态转到另一种状态。</p>\n      <p>它表示系统的<strong>行为模型</strong>（动态特性）。</p>"
+        },
+        {
+          "title": "三个核心概念",
+          "html": "<ul>\n        <li><strong>状态</strong>：系统在某一时刻的状况，例如“空闲”“通话中”；</li>\n        <li><strong>事件</strong>：在某一时刻发生的事情，它<strong>触发</strong>状态转换，例如“按下拨号键”“挂机”；</li>\n        <li><strong>转换</strong>：状态之间的变化，用带箭头的线表示，线上标注事件。</li>\n      </ul>"
+        },
+        {
+          "title": "符号（必背）",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>符号</th><th>图形</th></tr></thead>\n        <tbody>\n          <tr><td><strong>初态</strong>（开始状态）</td><td><strong>实心圆</strong> ●</td></tr>\n          <tr><td><strong>终态</strong>（结束状态）</td><td><strong>牛眼</strong>（圆内再画一个实心圆） ◉</td></tr>\n          <tr><td><strong>状态</strong></td><td>圆角矩形或圆形，内写状态名</td></tr>\n          <tr><td><strong>转换</strong></td><td>带箭头的线，旁边标事件名；可写成：<span class=\"formula\">事件[条件]/动作</span></td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "例：电话机的状态转换",
+          "html": "<div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"电话机状态转换图\">\n        <defs><marker id=\"stArrow\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7\" refY=\"4.5\" orient=\"auto\"><path d=\"M0 0 L9 4.5 L0 9 Z\" fill=\"#4b5a70\"/></marker></defs>\n        <circle cx=\"34\" cy=\"88\" r=\"9\" fill=\"#1b2430\"/>\n        <line class=\"f-arrow\" x1=\"43\" y1=\"88\" x2=\"76\" y2=\"88\" marker-end=\"url(#stArrow)\"/>\n        <rect class=\"f-soft\" x=\"80\" y=\"62\" width=\"96\" height=\"52\" rx=\"18\"/>\n        <text class=\"f-t\" x=\"128\" y=\"93\" text-anchor=\"middle\">空闲</text>\n        <rect class=\"f-soft\" x=\"250\" y=\"16\" width=\"96\" height=\"52\" rx=\"18\"/>\n        <text class=\"f-t\" x=\"298\" y=\"47\" text-anchor=\"middle\">拨号</text>\n        <rect class=\"f-soft\" x=\"250\" y=\"132\" width=\"96\" height=\"52\" rx=\"18\"/>\n        <text class=\"f-t\" x=\"298\" y=\"163\" text-anchor=\"middle\">忙音</text>\n        <rect class=\"f-soft\" x=\"434\" y=\"16\" width=\"96\" height=\"52\" rx=\"18\"/>\n        <text class=\"f-t\" x=\"482\" y=\"47\" text-anchor=\"middle\">通话</text>\n        <line class=\"f-arrow\" x1=\"168\" y1=\"76\" x2=\"244\" y2=\"48\" marker-end=\"url(#stArrow)\"/>\n        <text class=\"f-l\" x=\"172\" y=\"54\">摘机</text>\n        <line class=\"f-arrow\" x1=\"346\" y1=\"42\" x2=\"428\" y2=\"42\" marker-end=\"url(#stArrow)\"/>\n        <text class=\"f-l\" x=\"352\" y=\"34\">拨号成功</text>\n        <line class=\"f-arrow\" x1=\"298\" y1=\"68\" x2=\"298\" y2=\"126\" marker-end=\"url(#stArrow)\"/>\n        <text class=\"f-l\" x=\"306\" y=\"104\">拨号失败</text>\n        <path class=\"f-arrow\" d=\"M482 16 C 482 2 128 2 128 60\" marker-end=\"url(#stArrow)\"/>\n        <text class=\"f-l\" x=\"380\" y=\"24\">挂机</text>\n        <path class=\"f-arrow\" d=\"M250 158 C 208 158 170 142 132 118\" marker-end=\"url(#stArrow)\"/>\n        <text class=\"f-l\" x=\"156\" y=\"180\">挂机</text>\n      </svg><div class=\"fig-cap\">初态 ● → 空闲 —摘机→ 拨号 —拨号成功→ 通话 —挂机→ 空闲；拨号失败 → 忙音</div></div>\n      <ul>\n        <li>初态 → 空闲；</li>\n        <li>空闲 —摘机→ 拨号；</li>\n        <li>拨号 —拨号成功→ 通话；</li>\n        <li>拨号 —拨号失败→ 忙音；</li>\n        <li>通话 —挂机→ 空闲；</li>\n        <li>忙音 —挂机→ 空闲。</li>\n      </ul>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "状态转换图中，用什么表示初态和终态？",
+          "options": [
+            "矩形和菱形",
+            "实心圆和牛眼（圆内再画实心圆）",
+            "两个圆角矩形",
+            "虚线和实心圆"
+          ],
+          "answer": 1,
+          "explanation": "初态用实心圆，终态用牛眼（圆内再画一个实心圆），状态用圆角矩形或圆形，转换用带箭头的线。"
+        },
+        {
+          "type": "choice",
+          "prompt": "在状态转换图中，触发状态转换的是什么？",
+          "options": [
+            "事件",
+            "属性",
+            "模块",
+            "用例"
+          ],
+          "answer": 0,
+          "explanation": "事件触发状态转换，例如“摘机”“挂机”。转换旁标事件名，可写成“事件[条件]/动作”。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：状态转换图描述的是系统的行为模型，也就是系统的____特性。",
+          "answer": "动态",
+          "accept": [
+            "动态"
+          ],
+          "explanation": "状态转换图描述系统的动态特性，属于行为模型。"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "chapter": "第5章 · 总体设计",
+      "title": "软件结构图",
+      "sub": "层次图、HIPO 图、结构图，还有内聚耦合和变换分析。",
+      "goals": [
+        "层次图 vs 结构图",
+        "内聚与耦合",
+        "变换分析与事务分析"
+      ],
+      "cards": [
+        {
+          "title": "三个图形工具",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>工具</th><th>内容</th></tr></thead>\n        <tbody>\n          <tr><td><strong>层次图</strong></td><td>矩形框表示模块，连线表示上下级<strong>调用关系</strong>（隶属关系），<strong>只表示“谁调用谁”的层次</strong></td></tr>\n          <tr><td><strong>HIPO 图</strong></td><td>层次图 + 每个模块的 IPO 图（输入、处理、输出、注释）</td></tr>\n          <tr><td><strong>结构图</strong>（常说的“软件结构图”）</td><td>不仅表示模块层次和调用关系，还表示模块间传递的<strong>数据和控制信息</strong>，以及<strong>选择调用、循环调用</strong></td></tr>\n        </tbody></table></div>\n      <p><strong>区别：</strong><span class=\"hl\">层次图只画模块层次；结构图还画数据流、控制信息、选择调用和循环调用。</span></p>"
+        },
+        {
+          "title": "结构图的符号",
+          "html": "<div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"结构图示例\">\n        <defs><marker id=\"scArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#4b5a70\"/></marker></defs>\n        <rect class=\"f-soft\" x=\"250\" y=\"16\" width=\"140\" height=\"44\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"320\" y=\"43\" text-anchor=\"middle\">主控模块</text>\n        <rect class=\"f-box\" x=\"60\" y=\"108\" width=\"140\" height=\"44\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"130\" y=\"135\" text-anchor=\"middle\">输入模块</text>\n        <rect class=\"f-box\" x=\"250\" y=\"108\" width=\"140\" height=\"44\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"320\" y=\"135\" text-anchor=\"middle\">变换模块</text>\n        <rect class=\"f-box\" x=\"440\" y=\"108\" width=\"140\" height=\"44\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"510\" y=\"135\" text-anchor=\"middle\">输出模块</text>\n        <line class=\"f-arrow\" x1=\"290\" y1=\"60\" x2=\"150\" y2=\"106\" marker-end=\"url(#scArrow)\"/>\n        <line class=\"f-arrow\" x1=\"320\" y1=\"60\" x2=\"320\" y2=\"106\" marker-end=\"url(#scArrow)\"/>\n        <line class=\"f-arrow\" x1=\"350\" y1=\"60\" x2=\"490\" y2=\"106\" marker-end=\"url(#scArrow)\"/>\n        <circle cx=\"196\" cy=\"90\" r=\"4.5\" fill=\"#fff\" stroke=\"#4b5a70\" stroke-width=\"1.6\"/>\n        <circle cx=\"440\" cy=\"90\" r=\"4.5\" fill=\"#4b5a70\"/>\n        <polygon points=\"220,108 228,100 236,108 228,116\" fill=\"#fff\" stroke=\"#4b5a70\" stroke-width=\"1.6\"/>\n        <path class=\"f-arrow\" d=\"M510 152 C 566 158 574 186 520 192\" marker-end=\"url(#scArrow)\"/>\n        <text class=\"f-l\" x=\"572\" y=\"176\" text-anchor=\"start\">循环调用</text>\n        <text class=\"f-l\" x=\"182\" y=\"78\" text-anchor=\"end\">数据</text>\n        <text class=\"f-l\" x=\"452\" y=\"78\" text-anchor=\"start\">控制</text>\n        <text class=\"f-l\" x=\"244\" y=\"132\" text-anchor=\"start\">选择调用</text>\n        <g transform=\"translate(84,206)\">\n          <circle cx=\"0\" cy=\"0\" r=\"4.5\" fill=\"#fff\" stroke=\"#4b5a70\" stroke-width=\"1.6\"/>\n          <text class=\"f-l\" x=\"10\" y=\"4\">数据</text>\n          <circle cx=\"70\" cy=\"0\" r=\"4.5\" fill=\"#4b5a70\"/>\n          <text class=\"f-l\" x=\"80\" y=\"4\">控制</text>\n          <polygon points=\"130,-8 138,0 130,8 122,0\" fill=\"#fff\" stroke=\"#4b5a70\" stroke-width=\"1.6\"/>\n          <text class=\"f-l\" x=\"146\" y=\"4\">选择调用</text>\n          <path class=\"f-arrow\" d=\"M224 0 C 238 -10 250 -10 258 -2\" marker-end=\"url(#scArrow)\" stroke-width=\"1.4\"/>\n          <text class=\"f-l\" x=\"266\" y=\"4\">循环调用</text>\n        </g>\n      </svg><div class=\"fig-cap\">结构图：上层模块调用下层模块，连线上标数据、控制信息和调用类型</div></div>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>内容</th><th>画法</th></tr></thead>\n        <tbody>\n          <tr><td><strong>模块</strong></td><td>方框，框内写模块名</td></tr>\n          <tr><td><strong>调用关系</strong></td><td>上层模块和下层模块之间的连线（上调用下）</td></tr>\n          <tr><td><strong>数据</strong></td><td>带<strong>空心圆</strong>的小箭头</td></tr>\n          <tr><td><strong>控制信息</strong></td><td>带<strong>实心圆</strong>的小箭头</td></tr>\n          <tr><td><strong>选择调用</strong>（条件调用）</td><td>连线上的<strong>菱形</strong></td></tr>\n          <tr><td><strong>循环调用</strong></td><td>连线上的<strong>弧形箭头</strong></td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "模块独立性：内聚与耦合",
+          "html": "<p>衡量模块独立性的两条标准：<strong>内聚</strong>（越高越好）和<strong>耦合</strong>（越低越好）。总原则：<span class=\"hl\">高内聚、低耦合</span>。</p>\n      <p><strong>内聚由低到高：</strong>偶然内聚 → 逻辑内聚 → 时间内聚 → 过程内聚 → 通信内聚 → 顺序内聚 → <strong>功能内聚</strong>（最高）。</p>\n      <p><strong>耦合由低到高：</strong>非直接耦合 → 数据耦合 → 标记（特征）耦合 → 控制耦合 → 外部耦合 → 公共环境耦合 → <strong>内容耦合</strong>（最高）。</p>\n      <p>记法：<span class=\"hl\">内聚越高越好，耦合越低越好；内容耦合最差，功能内聚最好。</span></p>"
+        },
+        {
+          "title": "改进软件结构的七条启发规则",
+          "html": "<ol>\n        <li>改进软件结构，<strong>提高模块独立性</strong>；</li>\n        <li>模块规模应<strong>适中</strong>；</li>\n        <li>深度、宽度、扇出和扇入都<strong>适当</strong>；</li>\n        <li>模块的<strong>作用域应该在控制域之内</strong>；</li>\n        <li>降低模块接口的复杂程度；</li>\n        <li>设计<strong>单入口、单出口</strong>的模块；</li>\n        <li>模块功能应该<strong>可以预测</strong>。</li>\n      </ol>"
+        },
+        {
+          "title": "从数据流图变成结构图：变换分析 vs 事务分析",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th></th><th>变换分析</th><th>事务分析</th></tr></thead>\n        <tbody>\n          <tr><td><strong>用于什么数据流图</strong></td><td><strong>变换型</strong>数据流图</td><td><strong>事务型</strong>数据流图</td></tr>\n          <tr><td><strong>数据流图分几部分</strong></td><td>输入、变换中心、输出三部分</td><td>事务中心根据事务类型选择一条处理路径</td></tr>\n          <tr><td><strong>对应的结构图</strong></td><td>顶层一个主控模块，下面有<strong>输入模块、变换模块、输出模块</strong></td><td>一个<strong>调度模块</strong>，下面分别调用各事务模块</td></tr>\n        </tbody></table></div>\n      <p>一句话：<span class=\"hl\">变换分析看“输入—变换—输出”，事务分析看“按类型选路径”。</span></p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "层次图和结构图最主要的区别是？",
+          "options": [
+            "层次图只能画三层，结构图可以画任意层",
+            "结构图还表示模块间传递的数据、控制信息以及选择调用和循环调用",
+            "层次图不需要画模块名",
+            "结构图只能用于面向对象方法"
+          ],
+          "answer": 1,
+          "explanation": "层次图只表示模块的层次和调用关系；结构图还表示数据、控制信息、选择调用和循环调用。"
+        },
+        {
+          "type": "choice",
+          "prompt": "内聚和耦合，哪个越高越好、哪个越低越好？",
+          "options": [
+            "内聚越低越好，耦合越高越好",
+            "内聚越高越好，耦合越低越好",
+            "两者都越高越好",
+            "两者都越低越好"
+          ],
+          "answer": 1,
+          "explanation": "总原则是高内聚、低耦合：内聚越高越好，耦合越低越好。功能内聚最高，内容耦合最高（最差）。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：模块间传递数据用带____圆的小箭头表示。",
+          "answer": "空心",
+          "accept": [
+            "空心",
+            "空"
+          ],
+          "explanation": "带空心圆的小箭头表示数据，带实心圆的小箭头表示控制信息；菱形表示选择调用，弧形箭头表示循环调用。"
+        }
+      ]
+    },
+    {
+      "id": "pdtools",
+      "chapter": "第6章 · 详细设计",
+      "title": "过程设计的工具",
+      "sub": "程序流程图、盒图、PAD 图、判定表、判定树、PDL。",
+      "goals": [
+        "六种工具各自的特点",
+        "判定表怎么列",
+        "程序流程图的主要缺点"
+      ],
+      "cards": [
+        {
+          "title": "这些工具是干什么的",
+          "html": "<p>这些是<strong>详细设计</strong>阶段用来描述“<strong>每个模块内部怎么做</strong>”的工具。考试常考：<span class=\"hl\">给一段描述问用哪种工具</span>、<span class=\"hl\">把伪代码改画成盒图或 PAD 图</span>、<span class=\"hl\">列判定表</span>。</p>"
+        },
+        {
+          "title": "6.3.1 程序流程图",
+          "html": "<p><strong>符号：</strong>圆角矩形 = 开始/结束；矩形 = 处理；菱形 = 判断；平行四边形 = 输入/输出；带箭头的线 = 控制流。</p>\n      <ul>\n        <li><strong>优点：</strong>直观、清晰、易学易用；</li>\n        <li><strong>缺点：</strong>箭头可以<strong>随意转移控制</strong>，不符合结构化程序设计的要求；不易表示数据结构；容易让程序员过早考虑控制细节。</li>\n      </ul>"
+        },
+        {
+          "title": "6.3.2 盒图（N-S 图）",
+          "html": "<p>全部用矩形框<strong>嵌套</strong>表示，<strong>没有箭头</strong>，不能随意转移控制。</p>\n      <p><strong>基本结构：</strong>顺序（上下相接的框）、选择（用对角线分出的分支框）、多分支（CASE）、循环（当型和直到型）、调用。</p>\n      <ul>\n        <li><strong>优点：</strong>功能域明确，<strong>强制结构化</strong>；</li>\n        <li><strong>缺点：</strong>修改比较困难；嵌套层次一深，框图会很大。</li>\n      </ul>\n      <div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 420 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"盒图示例\">\n        <rect class=\"f-box\" x=\"20\" y=\"20\" width=\"170\" height=\"40\"/>\n        <text class=\"f-t\" x=\"105\" y=\"45\" text-anchor=\"middle\">输入成绩</text>\n        <rect class=\"f-box\" x=\"20\" y=\"60\" width=\"170\" height=\"92\"/>\n        <line class=\"f-line\" x1=\"20\" y1=\"60\" x2=\"190\" y2=\"92\"/>\n        <line class=\"f-line\" x1=\"190\" y1=\"60\" x2=\"20\" y2=\"92\"/>\n        <text class=\"f-l\" x=\"105\" y=\"76\" text-anchor=\"middle\">成绩 ≥ 60 ?</text>\n        <text class=\"f-l\" x=\"32\" y=\"104\" text-anchor=\"start\">真</text>\n        <text class=\"f-l\" x=\"178\" y=\"104\" text-anchor=\"end\">假</text>\n        <rect class=\"f-box\" x=\"20\" y=\"120\" width=\"85\" height=\"36\"/>\n        <text class=\"f-t\" x=\"62\" y=\"143\" text-anchor=\"middle\">及格</text>\n        <rect class=\"f-box\" x=\"105\" y=\"120\" width=\"85\" height=\"36\"/>\n        <text class=\"f-t\" x=\"147\" y=\"143\" text-anchor=\"middle\">不及格</text>\n        <text class=\"f-l\" x=\"300\" y=\"60\" text-anchor=\"middle\">没有箭头</text>\n        <text class=\"f-l\" x=\"300\" y=\"82\" text-anchor=\"middle\">只能嵌套</text>\n        <text class=\"f-l\" x=\"300\" y=\"104\" text-anchor=\"middle\">强制结构化</text>\n      </svg><div class=\"fig-cap\">盒图：顺序框 + 选择框（对角线）+ 分支框，全程无箭头</div></div>"
+        },
+        {
+          "title": "6.3.3 PAD 图（问题分析图）",
+          "html": "<p>用<strong>二维树形结构</strong>表示程序逻辑。</p>\n      <ul>\n        <li><strong>基本结构：</strong>顺序（竖着的框）、选择（向右伸出分支）、循环（向右伸出循环框，分当型和直到型）；</li>\n        <li><strong>优点：</strong>结构清晰；<strong>容易转换成高级语言程序</strong>，可由工具自动转换；既可用于程序逻辑，也可用于数据结构；支持自顶向下、逐步求精。</li>\n      </ul>"
+        },
+        {
+          "title": "6.3.4 判定表",
+          "html": "<p>适合表示<strong>条件很多、分支很多</strong>的复杂逻辑。表分成四部分：</p>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>左上：条件桩</th><th>右上：条件项</th></tr></thead>\n        <tbody>\n          <tr><td>左下：动作桩</td><td>右下：动作项</td></tr>\n        </tbody></table></div>\n      <p>每一列叫一条“<strong>规则</strong>”：在某种条件取值组合下执行什么动作。</p>\n      <p><strong>例：</strong>金额 ≥ 1000 且是会员打 8 折；金额 ≥ 1000 不是会员打 9 折；金额 &lt; 1000 且是会员打 9 折；都不是则不打折。</p>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>条件或动作</th><th>规则1</th><th>规则2</th><th>规则3</th><th>规则4</th></tr></thead>\n        <tbody>\n          <tr><td>金额 ≥ 1000？</td><td>Y</td><td>Y</td><td>N</td><td>N</td></tr>\n          <tr><td>是会员？</td><td>Y</td><td>N</td><td>Y</td><td>N</td></tr>\n          <tr><td>8 折</td><td>√</td><td></td><td></td><td></td></tr>\n          <tr><td>9 折</td><td></td><td>√</td><td>√</td><td></td></tr>\n          <tr><td>不打折</td><td></td><td></td><td></td><td>√</td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "6.3.5 判定树　6.3.6 过程设计语言（PDL）",
+          "html": "<p><strong>判定树：</strong>判定表的图形化形式。根节点是条件，每个分支是条件的取值，叶子是执行的动作。</p>\n      <ul><li><strong>优点：</strong>直观、容易理解；</li><li><strong>缺点：</strong>条件多时分支很繁琐。</li></ul>\n      <p><strong>过程设计语言（PDL，伪码）：</strong>外层用结构化的程序语法，内层用自然语言描述具体操作。</p>\n      <ul><li><strong>优点：</strong>易读、易维护，可以作为注释，便于转换成源程序。</li></ul>"
+        },
+        {
+          "title": "对比小结",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>工具</th><th>关键点</th></tr></thead>\n        <tbody>\n          <tr><td><strong>程序流程图</strong></td><td>自由，但箭头可随意跳，<strong>不强制结构化</strong></td></tr>\n          <tr><td><strong>盒图 N-S</strong></td><td>没有箭头，强制结构化，适合看逻辑嵌套，改起来难</td></tr>\n          <tr><td><strong>PAD 图</strong></td><td>二维树形，适合层次和<strong>自动转换代码</strong></td></tr>\n          <tr><td><strong>判定表</strong></td><td>多条件组合最严格、最完整</td></tr>\n          <tr><td><strong>判定树</strong></td><td>判定表的图形化，直观但分支多时繁琐</td></tr>\n          <tr><td><strong>PDL</strong></td><td>伪码，文字形式，可作注释、便于转程序</td></tr>\n        </tbody></table></div>\n      <p>记法：<span class=\"hl\">要“强制结构化”的是盒图、PAD、PDL；程序流程图不强制；条件组合多用判定表。</span></p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "下列哪种工具没有箭头、用矩形框嵌套表示逻辑、强制结构化？",
+          "options": [
+            "程序流程图",
+            "盒图（N-S 图）",
+            "结构图",
+            "数据流图"
+          ],
+          "answer": 1,
+          "explanation": "盒图（N-S 图）没有箭头，用矩形框嵌套，强制结构化。程序流程图有箭头，可以随意转移控制。"
+        },
+        {
+          "type": "choice",
+          "prompt": "程序流程图的主要缺点是？",
+          "options": [
+            "不能表示判断",
+            "箭头可以随意转移控制，不符合结构化程序设计要求",
+            "不能表示顺序结构",
+            "必须用计算机才能画"
+          ],
+          "answer": 1,
+          "explanation": "程序流程图直观易学，但箭头可随意转移控制，不符合结构化要求，也不易表示数据结构。"
+        },
+        {
+          "type": "choice",
+          "prompt": "要描述一个“条件很多、分支很多”的判断逻辑，最合适的工具是？",
+          "options": [
+            "判定表",
+            "层次图",
+            "状态转换图",
+            "E-R 图"
+          ],
+          "answer": 0,
+          "explanation": "判定表适合表示多条件组合的复杂逻辑，每一列是一条规则。判定树是它的图形化形式，条件多时分支繁琐。"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "chapter": "第7章 · 实现",
+      "title": "黑盒测试与白盒测试",
+      "sub": "测试步骤、逻辑覆盖、环形复杂度、等价划分、边界值。",
+      "goals": [
+        "测试的四个步骤",
+        "白盒：六种逻辑覆盖 + 基本路径",
+        "黑盒：等价划分、边界值、错误推测"
+      ],
+      "cards": [
+        {
+          "title": "先记测试的基本概念",
+          "html": "<p><strong>测试的目标：</strong>用最少的时间和人力，找出软件中潜在的各种错误和缺陷。</p>\n      <p><strong>测试步骤（四个）：</strong><span class=\"hl\">单元测试 → 集成测试 → 确认测试 → 系统测试</span>。</p>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>步骤</th><th>要点</th></tr></thead>\n        <tbody>\n          <tr><td><strong>单元测试</strong></td><td>重点测模块接口、局部数据结构、重要执行路径、出错处理、边界条件；包括代码审查和计算机测试</td></tr>\n          <tr><td><strong>集成测试</strong></td><td><strong>自顶向下</strong>集成（从主控模块开始，需要<strong>桩模块</strong>）和<strong>自底向上</strong>集成（从底层模块开始，需要<strong>驱动模块</strong>）；还有回归测试</td></tr>\n          <tr><td><strong>确认测试</strong></td><td>验证是否符合需求规格说明书；包括有效性测试、软件配置复查、Alpha 测试（用户在开发者场所）和 Beta 测试（用户在用户实际使用场所）</td></tr>\n          <tr><td><strong>系统测试</strong></td><td>和硬件、外设、网络等结合起来测试</td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "测试方法的分类",
+          "html": "<ul>\n        <li><strong>静态测试：</strong>代码审查、走查等，<strong>不运行程序</strong>；</li>\n        <li><strong>动态测试：</strong>真正运行程序，分两种：\n          <ul>\n            <li><strong>白盒测试</strong>（结构测试）：看得到程序内部，按内部逻辑设计测试用例；</li>\n            <li><strong>黑盒测试</strong>（功能测试）：不看内部代码，只看输入和输出是否符合需求。</li>\n          </ul>\n        </li>\n      </ul>"
+        },
+        {
+          "title": "7.6 白盒测试：逻辑覆盖（六种）",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>覆盖标准</th><th>含义</th></tr></thead>\n        <tbody>\n          <tr><td><strong>语句覆盖</strong></td><td>每条可执行语句至少执行一次（<strong>最弱</strong>）</td></tr>\n          <tr><td><strong>判定覆盖</strong>（分支覆盖）</td><td>每个判定的“真”和“假”分支至少各走一次</td></tr>\n          <tr><td><strong>条件覆盖</strong></td><td>每个判定中的每个条件的可能取值至少满足一次</td></tr>\n          <tr><td><strong>判定/条件覆盖</strong></td><td>同时满足判定覆盖和条件覆盖</td></tr>\n          <tr><td><strong>条件组合覆盖</strong></td><td>每个判定中各条件的所有取值组合至少出现一次</td></tr>\n          <tr><td><strong>路径覆盖</strong></td><td>程序中所有可能的执行路径至少走一次（<strong>最强</strong>）</td></tr>\n        </tbody></table></div>\n      <p>注意：<span class=\"hl\">条件覆盖不一定包含判定覆盖，判定覆盖也不一定包含条件覆盖；条件组合覆盖不一定包含路径覆盖。</span></p>"
+        },
+        {
+          "title": "基本路径测试与环形复杂度",
+          "html": "<ol>\n        <li>画出程序的<strong>控制流图</strong>（节点表示语句或判断，边表示控制流）；</li>\n        <li>计算<strong>环形复杂度</strong>：\n          <ul>\n            <li><span class=\"formula\">V(G) = E − N + 2</span>（E 是边数，N 是节点数）</li>\n            <li>或 <span class=\"formula\">V(G) = 判定节点数 + 1</span></li>\n            <li>或 <span class=\"formula\">V(G) = 控制流图中的区域数</span></li>\n          </ul>\n        </li>\n        <li>找出 V(G) 条<strong>独立路径</strong>；</li>\n        <li>为每条路径<strong>设计测试用例</strong>。</li>\n      </ol>\n      <p><strong>例：</strong>程序有 3 个判定节点，则 <span class=\"formula\">V(G) = 3 + 1 = 4</span>，需要设计至少 4 条独立路径对应的测试用例。</p>\n      <p>其他控制结构测试：条件测试、循环测试（简单循环取 0 次、1 次、2 次、最大次数等）。</p>"
+        },
+        {
+          "title": "7.7 黑盒测试：等价划分",
+          "html": "<p>把输入的可能取值分成若干互不相交的“<strong>等价类</strong>”，每一类里任取一个代表值，测试效果相同。</p>\n      <ul>\n        <li><strong>有效等价类：</strong>符合需求的输入；</li>\n        <li><strong>无效等价类：</strong>不符合需求的输入。</li>\n      </ul>\n      <p><strong>设计测试用例的规则：</strong></p>\n      <ol>\n        <li>设计一个测试用例，让它<strong>尽可能多地覆盖有效等价类</strong>；</li>\n        <li>为<strong>每一个无效等价类分别设计一个测试用例</strong>（每次只覆盖一个无效等价类）。</li>\n      </ol>\n      <p><strong>例：</strong>输入成绩 score，要求是 0～100 的整数。</p>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>等价类</th><th>取值</th></tr></thead>\n        <tbody>\n          <tr><td>有效等价类</td><td>0 ≤ score ≤ 100（如 75）</td></tr>\n          <tr><td>无效等价类 1</td><td>score &lt; 0（如 -5）</td></tr>\n          <tr><td>无效等价类 2</td><td>score &gt; 100（如 105）</td></tr>\n          <tr><td>无效等价类 3</td><td>非整数或非数字（如 85.5、abc）</td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "边界值分析、错误推测法",
+          "html": "<p><strong>边界值分析：</strong>经验表明错误最容易发生在边界上，所以取<strong>边界值和边界附近的值</strong>。</p>\n      <p>例：输入范围是 0～100，测试取：<span class=\"hl\">-1、0、1、99、100、101</span>。</p>\n      <p><strong>错误推测法：</strong>根据经验和直觉，猜想程序容易出错的地方来设计用例，例如：空输入、0、非法字符、重复数据、顺序颠倒、数据溢出等。</p>\n      <p><strong>顺带记：</strong>测试和调试不同。测试是<strong>发现错误</strong>；调试是<strong>定位错误的位置和原因并改正</strong>。调试方法有蛮力法、回溯法、原因排错法。</p>"
+        },
+        {
+          "title": "白盒 vs 黑盒（必背表）",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th></th><th>白盒测试</th><th>黑盒测试</th></tr></thead>\n        <tbody>\n          <tr><td><strong>别称</strong></td><td>结构测试、逻辑驱动测试</td><td>功能测试、数据驱动测试</td></tr>\n          <tr><td><strong>是否看内部代码</strong></td><td>看，完全知道内部逻辑</td><td>不看，只看外部功能和输入输出</td></tr>\n          <tr><td><strong>主要方法</strong></td><td>逻辑覆盖、基本路径测试、循环测试</td><td>等价划分、边界值分析、错误推测</td></tr>\n          <tr><td><strong>常见阶段</strong></td><td>单元测试</td><td>确认测试、系统测试</td></tr>\n          <tr><td><strong>优点</strong></td><td>测试比较彻底</td><td>不需要了解代码，从用户角度出发</td></tr>\n        </tbody></table></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "测试的四个步骤按顺序是？",
+          "options": [
+            "单元测试 → 集成测试 → 确认测试 → 系统测试",
+            "集成测试 → 单元测试 → 确认测试 → 系统测试",
+            "单元测试 → 确认测试 → 集成测试 → 系统测试",
+            "确认测试 → 单元测试 → 集成测试 → 系统测试"
+          ],
+          "answer": 0,
+          "explanation": "测试步骤：单元测试 → 集成测试 → 确认测试 → 系统测试。单元测试和集成测试主要用白盒方法，确认测试和系统测试主要用黑盒方法。"
+        },
+        {
+          "type": "choice",
+          "prompt": "等价划分和边界值分析属于哪类测试？",
+          "options": [
+            "白盒测试",
+            "黑盒测试",
+            "静态测试",
+            "调试"
+          ],
+          "answer": 1,
+          "explanation": "等价划分、边界值分析、错误推测法都是黑盒测试技术。逻辑覆盖、基本路径测试属于白盒测试。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：某程序有 2 个判定节点，环形复杂度 V(G) = ____。",
+          "answer": "3",
+          "accept": [
+            "3",
+            "三"
+          ],
+          "explanation": "V(G) = 判定节点数 + 1 = 2 + 1 = 3，需要 3 条独立路径的测试用例。也可以用 V(G) = E − N + 2 计算。"
+        }
+      ]
+    },
+    {
+      "id": "oo",
+      "chapter": "第9–10章 · 面向对象 / 第13章 · 项目管理",
+      "title": "面向对象分析与项目管理",
+      "sub": "类图、用例图、事件跟踪图、状态图，以及代码行技术。",
+      "goals": [
+        "类图与用例图的符号",
+        "事件跟踪图与状态图",
+        "代码行技术（三点估算）"
+      ],
+      "cards": [
+        {
+          "title": "先记几个面向对象的基本词",
+          "html": "<ul>\n        <li><strong>对象</strong>：封装了数据和操作（方法）的实体；</li>\n        <li><strong>类</strong>：对具有相同属性和操作的对象的抽象；对象是类的实例；</li>\n        <li><strong>继承</strong>：子类继承父类的属性和操作，并可扩展；</li>\n        <li><strong>消息</strong>：对象之间通信的方式；</li>\n        <li><strong>封装</strong>：把数据和操作放在一起并隐藏内部细节；</li>\n        <li><strong>多态</strong>：同一个操作作用于不同对象，产生不同的结果。</li>\n      </ul>\n      <p><strong>面向对象方法学的优点：</strong>与人类习惯的思维方式一致；稳定性好；可重用性好；较易开发大型软件产品；可维护性好。</p>"
+        },
+        {
+          "title": "9.4.1 类图的基本符号",
+          "html": "<p>类图是对象模型的核心，用来表示类、类的属性、操作以及类之间的关系。</p>\n      <p>类用<strong>矩形框</strong>表示，通常分三层：</p>\n      <div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 560 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"类图示例\">\n        <rect class=\"f-soft\" x=\"40\" y=\"10\" width=\"190\" height=\"170\" rx=\"4\"/>\n        <line class=\"f-line\" x1=\"40\" y1=\"54\" x2=\"230\" y2=\"54\"/>\n        <line class=\"f-line\" x1=\"40\" y1=\"120\" x2=\"230\" y2=\"120\"/>\n        <text class=\"f-t\" x=\"135\" y=\"38\" text-anchor=\"middle\">读者</text>\n        <text class=\"f-l\" x=\"52\" y=\"76\">- 读者证号 : String</text>\n        <text class=\"f-l\" x=\"52\" y=\"96\">- 姓名 : String</text>\n        <text class=\"f-l\" x=\"52\" y=\"114\"># 类型 : String</text>\n        <text class=\"f-l\" x=\"52\" y=\"142\">+ 借书()</text>\n        <text class=\"f-l\" x=\"52\" y=\"162\">+ 还书()</text>\n        <text class=\"f-l\" x=\"300\" y=\"64\">+ 公有的　- 私有的　# 受保护的</text>\n        <text class=\"f-l\" x=\"300\" y=\"92\">顶层：类名</text>\n        <text class=\"f-l\" x=\"300\" y=\"114\">中层：属性（名称、类型）</text>\n        <text class=\"f-l\" x=\"300\" y=\"136\">底层：操作（方法或服务）</text>\n      </svg><div class=\"fig-cap\">类图：一个分三层的矩形框</div></div>\n      <p>可见性符号：<span class=\"formula\">+</span> 公有的，<span class=\"formula\">-</span> 私有的，<span class=\"formula\">#</span> 受保护的。</p>"
+        },
+        {
+          "title": "9.4.2 类之间的关系",
+          "html": "<div class=\"table-wrap\"><table>\n        <thead><tr><th>关系</th><th>符号</th><th>含义</th></tr></thead>\n        <tbody>\n          <tr><td><strong>关联</strong></td><td>实线（可带箭头）</td><td>类与类之间的连接；两端可标多重度：1、0..1、1..*、*</td></tr>\n          <tr><td><strong>聚合</strong></td><td>空心菱形 + 实线</td><td>整体与部分，“has-a”；部分可以独立存在</td></tr>\n          <tr><td><strong>组合</strong></td><td>实心菱形 + 实线</td><td>强聚合；部分不能独立存在，随整体一起消亡</td></tr>\n          <tr><td><strong>泛化（继承）</strong></td><td>实线 + 空心三角箭头</td><td>子类继承父类，“is-a”</td></tr>\n          <tr><td><strong>依赖</strong></td><td>虚线 + 箭头</td><td>一个类的变化会影响另一个类</td></tr>\n          <tr><td><strong>实现</strong></td><td>虚线 + 空心三角箭头</td><td>类实现接口</td></tr>\n        </tbody></table></div>\n      <p><strong>例：图书管理系统</strong></p>\n      <div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"类图关系示例\">\n        <rect class=\"f-box\" x=\"20\" y=\"50\" width=\"150\" height=\"84\" rx=\"4\"/>\n        <line class=\"f-line\" x1=\"20\" y1=\"82\" x2=\"170\" y2=\"82\"/>\n        <text class=\"f-t\" x=\"95\" y=\"71\" text-anchor=\"middle\">读者</text>\n        <text class=\"f-l\" x=\"30\" y=\"102\">借书证号、姓名</text>\n        <text class=\"f-l\" x=\"30\" y=\"120\">借书()、还书()</text>\n        <rect class=\"f-box\" x=\"245\" y=\"50\" width=\"150\" height=\"84\" rx=\"4\"/>\n        <line class=\"f-line\" x1=\"245\" y1=\"82\" x2=\"395\" y2=\"82\"/>\n        <text class=\"f-t\" x=\"320\" y=\"71\" text-anchor=\"middle\">借阅记录</text>\n        <text class=\"f-l\" x=\"255\" y=\"102\">借阅号、借出日期</text>\n        <text class=\"f-l\" x=\"255\" y=\"120\">应还日期</text>\n        <rect class=\"f-box\" x=\"470\" y=\"50\" width=\"150\" height=\"84\" rx=\"4\"/>\n        <line class=\"f-line\" x1=\"470\" y1=\"82\" x2=\"620\" y2=\"82\"/>\n        <text class=\"f-t\" x=\"545\" y=\"71\" text-anchor=\"middle\">图书</text>\n        <text class=\"f-l\" x=\"480\" y=\"102\">书号、书名、作者</text>\n        <text class=\"f-l\" x=\"480\" y=\"120\">状态</text>\n        <line class=\"f-line\" x1=\"170\" y1=\"92\" x2=\"245\" y2=\"92\"/>\n        <text class=\"f-l\" x=\"178\" y=\"84\">1</text>\n        <text class=\"f-l\" x=\"228\" y=\"84\">*</text>\n        <line class=\"f-line\" x1=\"395\" y1=\"92\" x2=\"470\" y2=\"92\"/>\n        <text class=\"f-l\" x=\"402\" y=\"84\">多</text>\n        <text class=\"f-l\" x=\"454\" y=\"84\">1</text>\n        <text class=\"f-l\" x=\"320\" y=\"176\" text-anchor=\"middle\">读者 1 —— * 借阅记录 多 —— 1 图书</text>\n      </svg><div class=\"fig-cap\">读者 1 对多 借阅记录，借阅记录 多对 1 图书</div></div>"
+        },
+        {
+          "title": "9.6.1 用例图",
+          "html": "<p>从“外部用户（<strong>参与者</strong>）”的角度，说明系统有哪些功能（<strong>用例</strong>），谁可以使用这些功能。</p>\n      <div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 620 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"用例图示例\">\n        <rect class=\"f-soft\" x=\"190\" y=\"12\" width=\"400\" height=\"196\" rx=\"10\" fill-opacity=\"0.35\"/>\n        <text class=\"f-name\" x=\"390\" y=\"34\" text-anchor=\"middle\">图书管理系统</text>\n        <rect x=\"34\" y=\"80\" width=\"26\" height=\"60\" rx=\"8\" class=\"f-box\"/>\n        <circle cx=\"47\" cy=\"60\" r=\"15\" class=\"f-box\"/>\n        <text class=\"f-t\" x=\"47\" y=\"164\" text-anchor=\"middle\">读者</text>\n        <ellipse class=\"f-green\" cx=\"280\" cy=\"72\" rx=\"62\" ry=\"25\"/>\n        <text class=\"f-t\" x=\"280\" y=\"77\" text-anchor=\"middle\">借书</text>\n        <ellipse class=\"f-green\" cx=\"280\" cy=\"154\" rx=\"62\" ry=\"25\"/>\n        <text class=\"f-t\" x=\"280\" y=\"159\" text-anchor=\"middle\">还书</text>\n        <ellipse class=\"f-green\" cx=\"430\" cy=\"154\" rx=\"68\" ry=\"25\"/>\n        <text class=\"f-t\" x=\"430\" y=\"159\" text-anchor=\"middle\">查询图书</text>\n        <line class=\"f-line\" x1=\"60\" y1=\"96\" x2=\"218\" y2=\"80\"/>\n        <line class=\"f-line\" x1=\"60\" y1=\"112\" x2=\"218\" y2=\"150\"/>\n        <line class=\"f-line\" x1=\"60\" y1=\"106\" x2=\"362\" y2=\"150\"/>\n        <text class=\"f-l\" x=\"180\" y=\"118\" text-anchor=\"middle\">参与者</text>\n        <ellipse class=\"f-amber\" cx=\"480\" cy=\"74\" rx=\"68\" ry=\"25\"/>\n        <text class=\"f-t\" x=\"480\" y=\"79\" text-anchor=\"middle\">验证读者证</text>\n        <line class=\"f-dash\" x1=\"342\" y1=\"74\" x2=\"410\" y2=\"74\" marker-end=\"url(#ucArrow)\"/>\n        <text class=\"f-l\" x=\"376\" y=\"64\" text-anchor=\"middle\">«include»</text>\n        <defs><marker id=\"ucArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#7a8699\"/></marker></defs>\n        <text class=\"f-l\" x=\"390\" y=\"200\" text-anchor=\"middle\">椭圆 = 用例　虚线箭头 = 包含/扩展</text>\n      </svg><div class=\"fig-cap\">读者可以使用借书、还书、查询图书；借书包含“验证读者证”</div></div>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th>成分</th><th>图形</th></tr></thead>\n        <tbody>\n          <tr><td><strong>参与者</strong>（Actor）</td><td>小人图形，表示用户或外部系统</td></tr>\n          <tr><td><strong>用例</strong>（Use Case）</td><td>椭圆，里面写功能名</td></tr>\n          <tr><td><strong>系统边界</strong></td><td>矩形框，用例放框内，参与者在框外</td></tr>\n          <tr><td><strong>关联</strong></td><td>参与者与用例之间的实线</td></tr>\n          <tr><td><strong>包含 «include»</strong></td><td>虚线箭头，表示一个用例必然要用到另一个用例</td></tr>\n          <tr><td><strong>扩展 «extend»</strong></td><td>虚线箭头，表示某个用例是另一个用例的补充或可选情况</td></tr>\n          <tr><td><strong>泛化</strong></td><td>空心三角箭头，参与者之间或用例之间</td></tr>\n        </tbody></table></div>\n      <p><strong>建立用例模型的步骤：</strong>确定系统边界 → 识别参与者 → 识别用例 → 画用例图 → 描述每个用例的事件流。</p>\n      <p><strong>三种模型的关系：</strong>对象模型（类图）描述静态结构，是基本模型；动态模型（状态图、事件跟踪图）描述交互和状态变化；功能模型（用例图、数据流图）描述系统功能。功能模型说明做什么，动态模型说明何时做，对象模型说明对谁做。</p>"
+        },
+        {
+          "title": "10.4.3 事件跟踪图",
+          "html": "<p>描述一次具体的业务或脚本中，各个对象之间你发一个消息、我回一个事件的<strong>先后顺序</strong>（相当于时序图）。</p>\n      <p><strong>画法：</strong>图顶部用矩形框写出各个对象的名字，每个对象向下画一条竖线（生命线）；时间从上往下走；事件用从发送对象指向接收对象的<strong>水平箭头</strong>表示，箭头上写事件名。</p>\n      <div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"事件跟踪图示例\">\n        <defs><marker id=\"evArrow\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7\" refY=\"4.5\" orient=\"auto\"><path d=\"M0 0 L9 4.5 L0 9 Z\" fill=\"#4b5a70\"/></marker></defs>\n        <rect class=\"f-box\" x=\"40\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"95\" y=\"32\" text-anchor=\"middle\">读者</text>\n        <rect class=\"f-box\" x=\"240\" y=\"10\" width=\"130\" height=\"34\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"305\" y=\"32\" text-anchor=\"middle\">借书系统</text>\n        <rect class=\"f-box\" x=\"460\" y=\"10\" width=\"120\" height=\"34\" rx=\"4\"/>\n        <text class=\"f-t\" x=\"520\" y=\"32\" text-anchor=\"middle\">图书数据库</text>\n        <line class=\"f-dash\" x1=\"95\" y1=\"44\" x2=\"95\" y2=\"220\"/>\n        <line class=\"f-dash\" x1=\"305\" y1=\"44\" x2=\"305\" y2=\"220\"/>\n        <line class=\"f-dash\" x1=\"520\" y1=\"44\" x2=\"520\" y2=\"220\"/>\n        <line class=\"f-arrow\" x1=\"95\" y1=\"68\" x2=\"305\" y2=\"68\" marker-end=\"url(#evArrow)\"/>\n        <text class=\"f-l\" x=\"200\" y=\"62\" text-anchor=\"middle\">借书请求</text>\n        <line class=\"f-arrow\" x1=\"305\" y1=\"100\" x2=\"520\" y2=\"100\" marker-end=\"url(#evArrow)\"/>\n        <text class=\"f-l\" x=\"412\" y=\"94\" text-anchor=\"middle\">查询图书状态</text>\n        <line class=\"f-arrow\" x1=\"520\" y1=\"132\" x2=\"305\" y2=\"132\" marker-end=\"url(#evArrow)\"/>\n        <text class=\"f-l\" x=\"412\" y=\"126\" text-anchor=\"middle\">返回查询结果</text>\n        <line class=\"f-arrow\" x1=\"305\" y1=\"164\" x2=\"95\" y2=\"164\" marker-end=\"url(#evArrow)\"/>\n        <text class=\"f-l\" x=\"200\" y=\"158\" text-anchor=\"middle\">通知结果</text>\n      </svg><div class=\"fig-cap\">借书过程的事件跟踪图：时间从上往下</div></div>"
+        },
+        {
+          "title": "10.4.4 状态图",
+          "html": "<p>对动态模型中需要关心状态变化的对象，画出它有哪些状态、什么事件会让它转换状态。</p>\n      <div class=\"fig-wrap\"><svg class=\"figure\" viewBox=\"0 0 640 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"订单状态图\">\n        <defs><marker id=\"ordArrow\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7\" refY=\"4.5\" orient=\"auto\"><path d=\"M0 0 L9 4.5 L0 9 Z\" fill=\"#4b5a70\"/></marker></defs>\n        <circle cx=\"22\" cy=\"70\" r=\"8\" fill=\"#1b2430\"/>\n        <line class=\"f-arrow\" x1=\"30\" y1=\"70\" x2=\"50\" y2=\"70\" marker-end=\"url(#ordArrow)\"/>\n        <rect class=\"f-soft\" x=\"54\" y=\"46\" width=\"92\" height=\"48\" rx=\"16\"/>\n        <text class=\"f-t\" x=\"100\" y=\"75\" text-anchor=\"middle\">待付款</text>\n        <rect class=\"f-soft\" x=\"212\" y=\"16\" width=\"92\" height=\"48\" rx=\"16\"/>\n        <text class=\"f-t\" x=\"258\" y=\"45\" text-anchor=\"middle\">已付款</text>\n        <rect class=\"f-soft\" x=\"212\" y=\"106\" width=\"92\" height=\"48\" rx=\"16\"/>\n        <text class=\"f-t\" x=\"258\" y=\"135\" text-anchor=\"middle\">已取消</text>\n        <rect class=\"f-soft\" x=\"372\" y=\"16\" width=\"92\" height=\"48\" rx=\"16\"/>\n        <text class=\"f-t\" x=\"418\" y=\"45\" text-anchor=\"middle\">已发货</text>\n        <rect class=\"f-soft\" x=\"520\" y=\"16\" width=\"92\" height=\"48\" rx=\"16\"/>\n        <text class=\"f-t\" x=\"566\" y=\"45\" text-anchor=\"middle\">已完成</text>\n        <line class=\"f-arrow\" x1=\"146\" y1=\"58\" x2=\"208\" y2=\"40\" marker-end=\"url(#ordArrow)\"/>\n        <line class=\"f-arrow\" x1=\"146\" y1=\"84\" x2=\"208\" y2=\"120\" marker-end=\"url(#ordArrow)\"/>\n        <line class=\"f-arrow\" x1=\"304\" y1=\"40\" x2=\"368\" y2=\"40\" marker-end=\"url(#ordArrow)\"/>\n        <line class=\"f-arrow\" x1=\"464\" y1=\"40\" x2=\"516\" y2=\"40\" marker-end=\"url(#ordArrow)\"/>\n        <circle cx=\"628\" cy=\"40\" r=\"9\" fill=\"none\" stroke=\"#1b2430\" stroke-width=\"2\"/>\n        <circle cx=\"628\" cy=\"40\" r=\"4.5\" fill=\"#1b2430\"/>\n        <line class=\"f-arrow\" x1=\"612\" y1=\"40\" x2=\"616\" y2=\"40\" marker-end=\"url(#ordArrow)\"/>\n        <circle cx=\"628\" cy=\"132\" r=\"9\" fill=\"none\" stroke=\"#1b2430\" stroke-width=\"2\"/>\n        <circle cx=\"628\" cy=\"132\" r=\"4.5\" fill=\"#1b2430\"/>\n        <line class=\"f-arrow\" x1=\"304\" y1=\"132\" x2=\"616\" y2=\"132\" marker-end=\"url(#ordArrow)\"/>\n        <text class=\"f-l\" x=\"180\" y=\"34\" text-anchor=\"middle\">支付成功</text>\n        <text class=\"f-l\" x=\"180\" y=\"140\" text-anchor=\"middle\">取消/超时</text>\n        <text class=\"f-l\" x=\"336\" y=\"32\" text-anchor=\"middle\">发货</text>\n        <text class=\"f-l\" x=\"490\" y=\"32\" text-anchor=\"middle\">确认收货</text>\n      </svg><div class=\"fig-cap\">订单状态图：初态 ●、状态圆角矩形、终态牛眼</div></div>\n      <div class=\"table-wrap\"><table>\n        <thead><tr><th></th><th>事件跟踪图</th><th>状态图</th></tr></thead>\n        <tbody>\n          <tr><td><strong>描述对象</strong></td><td>多个对象之间的事件交互</td><td>一般针对一个对象</td></tr>\n          <tr><td><strong>关注点</strong></td><td>事件发生的先后顺序</td><td>对象的状态及状态转换</td></tr>\n          <tr><td><strong>时间</strong></td><td>强调时间顺序，自上而下</td><td>不强调具体时间，只强调事件触发转换</td></tr>\n        </tbody></table></div>"
+        },
+        {
+          "title": "13.1.1 代码行技术（规模估算）",
+          "html": "<p><strong>定义：</strong>根据以往开发类似产品的经验和历史数据，估算新软件产品的源程序<strong>代码行数</strong>。</p>\n      <p><strong>步骤：</strong></p>\n      <ol>\n        <li>把软件进行<strong>功能分解</strong>，分成若干模块或部分；</li>\n        <li>对每个部分估计最少代码行数 <strong>a</strong>、最可能代码行数 <strong>m</strong>、最多代码行数 <strong>b</strong>；</li>\n        <li>用<strong>三点估算法</strong>求期望值：<span class=\"formula\">E = (a + 4m + b) / 6</span>；</li>\n        <li>汇总得到总代码行数（单位常用 LOC 或 KLOC，千行）。</li>\n      </ol>\n      <p><strong>例：</strong>某模块最少 600 行，最可能 900 行，最多 1800 行：<br><span class=\"formula\">E = (600 + 4×900 + 1800) / 6 = 6000 / 6 = 1000 行</span></p>\n      <p><strong>用途：</strong>进一步估算工作量（人月、人日）；<span class=\"formula\">生产率 = 代码行数 / 工作量</span>（如 1000 行 / 2 人月 = 0.5 KLOC/人月）。</p>\n      <p><strong>优点：</strong>简单、直观、容易操作，有历史数据可以参照。</p>\n      <p><strong>缺点：</strong>①依赖<strong>编程语言</strong>（同样的功能用不同语言代码行数不同）；②依赖程序员的<strong>水平和编码风格</strong>；③在项目<strong>早期</strong>难以准确估算；④只反映<strong>程序规模</strong>，不反映功能的复杂程度。</p>"
+        },
+        {
+          "title": "13.1.2 功能点技术（顺带了解）",
+          "html": "<p>由 Albrecht 提出，从用户看到的功能角度估算规模，<strong>与编程语言无关</strong>。</p>\n      <ul>\n        <li><strong>5 个信息域特征：</strong>外部输入（EI）、外部输出（EO）、外部查询（EQ）、内部逻辑文件（ILF）、外部接口文件（EIF）；</li>\n        <li>每个特征按复杂度（低、中、高）赋权值，求和得到<strong>未调整功能点 UFP</strong>；</li>\n        <li>14 个复杂性因子，每个取 0～5 分，<span class=\"formula\">TCF = 0.65 + 0.01 × ΣFi</span>；</li>\n        <li><span class=\"formula\">FP = UFP × TCF</span>。</li>\n      </ul>\n      <p><strong>同章顺带：</strong>甘特图表示任务起止进度，但不能表示任务依赖；工程网络图（PERT）可算最早/最迟开始时间和<strong>关键路径</strong>；关键路径是从起点到终点的<strong>最长路径</strong>，决定项目最短工期，关键路径上的任务没有时间余量。</p>"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "prompt": "类图中，表示“聚合”（部分可以独立存在）的符号是？",
+          "options": [
+            "实心菱形 + 实线",
+            "空心菱形 + 实线",
+            "虚线 + 箭头",
+            "实线 + 空心三角箭头"
+          ],
+          "answer": 1,
+          "explanation": "空心菱形是聚合（部分可独立存在）；实心菱形是组合（部分随整体存在）；实线+空心三角是继承（泛化）；虚线+箭头是依赖。"
+        },
+        {
+          "type": "choice",
+          "prompt": "用例图中 «include» 表示什么？",
+          "options": [
+            "某个用例是另一个用例的可选补充",
+            "一个用例必然要用到另一个用例",
+            "参与者之间的继承",
+            "用例的执行顺序"
+          ],
+          "answer": 1,
+          "explanation": "«include» 是包含：一个用例必然要用到另一个用例，用虚线箭头表示；«extend» 是扩展：某个用例是另一个用例的补充或可选情况。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填空：某模块最少 500 行，最可能 800 行，最多 1400 行，三点法期望代码行数 E = ____ 行。",
+          "answer": "850",
+          "accept": [
+            "850"
+          ],
+          "explanation": "E = (500 + 4×800 + 1400) / 6 = 5100 / 6 = 850 行。"
+        }
+      ]
+    }
+  ]
+}
